@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0F0F0F">
-<title>Ducati Uzbekistan — в наличии</title>
+<title>Ducati Uzbekistan</title>
+<meta name="description" content="Официальный дилер Ducati в Узбекистане: мотоциклы в наличии со скидкой, любая модель 2027 года под заказ и оригинальная экипировка. Tashkent City.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ducati Uzbekistan">
+<meta property="og:title" content="Ducati Uzbekistan — мотоциклы, заказ и экипировка">
+<meta property="og:description" content="Мотоциклы в наличии со скидкой, линейка 2027 под заказ и экипировка Ducati. Tashkent City.">
+<meta property="og:url" content="https://ducatiuz.github.io/showroom/">
+<meta property="og:image" content="https://ducatiuz.github.io/showroom/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23CC0000'/%3E%3Crect x='11' y='11' width='10' height='10' fill='white'/%3E%3C/svg%3E">
+
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&subset=cyrillic,latin&display=swap" rel="stylesheet">
@@ -235,34 +246,195 @@ footer .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
 .ctas .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .phone{font-size:12px;color:var(--dg);text-align:center;margin-top:12px}
 body.lock{overflow:hidden}
+
+/* ================= v2 additions ================= */
+.cu{font-family:'DS','Montserrat',sans-serif;font-weight:400;font-size:.48em;color:var(--fg);margin-left:6px;letter-spacing:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+body{padding-bottom:env(safe-area-inset-bottom)}
+.top .wrap{gap:14px}
+.nav{display:none;gap:26px;margin-left:34px;margin-right:auto}
+.nav a{font-family:'DSC','Montserrat',sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg);transition:color .2s}
+.nav a:hover,.nav a.on{color:#fff}
+@media(min-width:1000px){.nav{display:flex}}
+.tright{display:flex;align-items:center;gap:10px}
+.ig{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);color:var(--fg);transition:.2s}
+.ig:hover{color:#fff;border-color:#fff}
+.hbtn{display:none;background:var(--red);color:#fff;padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hbtn:hover{background:var(--red-d)}
+@media(min-width:700px){.hbtn{display:inline-flex}}
+@media(max-width:479px){.top .ig{display:none}.brand i{font-size:10px;letter-spacing:.24em}.lang button{padding:7px 8px}}
+
+/* hero: full screen photo */
+.hero2{position:relative;min-height:calc(100svh - 60px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line);background:#0b0b0b}
+.hero2 picture,.hero2 .ph{position:absolute;inset:0}
+.hero2 img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.04);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.35) 0%,rgba(11,11,11,0) 30%,rgba(11,11,11,.55) 58%,#0b0b0b 92%)}
+@media(min-width:900px){
+  .hero2 picture{left:38%}
+  .hero2 img{object-position:50% 50%}
+  .hero2::after{background:linear-gradient(90deg,#0b0b0b 36%,rgba(11,11,11,.6) 52%,rgba(11,11,11,0) 72%),linear-gradient(0deg,#0b0b0b 0%,rgba(11,11,11,0) 30%)}
+  .hero2{align-items:center}
+}
+.hero2 .wrap{position:relative;z-index:2;width:100%;padding-top:80px;padding-bottom:40px}
+.hero2 h1{font-family:var(--fx);font-weight:700;text-transform:uppercase;font-size:clamp(44px,12vw,120px);line-height:.9;margin:18px 0 18px;letter-spacing:-.01em}
+html[lang="ru"] .hero2 h1{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.03em}
+.hero2 h1 em{font-style:normal;color:var(--red);display:block}
+.hero2 .sub{max-width:520px;color:var(--lg);font-size:16.5px;line-height:1.55}
+.hctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stats{flex-wrap:wrap}
+@media(max-width:699px){.stats div{flex:1 1 40%;margin-bottom:14px}.stats div:nth-child(2n){border-right:0;margin-right:0}}
+
+/* full-bleed banner */
+.banner{position:relative;margin:56px calc(50% - 50vw) 0;width:100vw;min-height:78svh;display:flex;align-items:flex-end;overflow:hidden;background:#0b0b0b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.banner picture{position:absolute;inset:0}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,0) 25%,rgba(11,11,11,.7) 60%,#0b0b0b 96%)}
+.banner .bx{position:relative;z-index:2;max-width:1240px;margin:0 auto;width:100%;padding:0 20px 46px}
+@media(min-width:900px){
+  .banner{align-items:center;min-height:86svh}
+  .banner picture{left:auto;right:0;width:62%}
+  .banner.l picture{right:auto;left:0}
+  .banner::after{background:linear-gradient(90deg,#0b0b0b 38%,rgba(11,11,11,.55) 50%,rgba(11,11,11,0) 66%)}
+  .banner.l::after{background:linear-gradient(270deg,#0b0b0b 38%,rgba(11,11,11,.55) 50%,rgba(11,11,11,0) 66%)}
+  .banner .bx{padding:0 40px}
+  .banner.l .bx>div{margin-left:auto}
+}
+.banner .bx>div{max-width:520px}
+.banner h2{font-family:var(--fx);font-weight:700;text-transform:uppercase;font-size:clamp(32px,6.4vw,64px);line-height:.98;margin:16px 0 14px}
+html[lang="ru"] .banner h2{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.025em}
+.banner p{color:var(--lg);line-height:1.55;font-size:16px}
+.banner .btn{margin-top:24px}
+.grid .banner{grid-column:1/-1;margin-top:20px;margin-bottom:20px}
+
+/* why */
+.why{padding:70px 0 10px}
+.why h2{font-family:var(--fx);font-weight:700;text-transform:uppercase;font-size:clamp(28px,5vw,48px);line-height:1;margin-top:14px}
+html[lang="ru"] .why h2{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.02em}
+.wgrid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+@media(min-width:700px){.wgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.wgrid{grid-template-columns:repeat(4,1fr)}}
+.wgrid div{background:var(--ink);padding:26px 22px 30px;position:relative}
+.wgrid b{display:block;font-family:'DSX',sans-serif;font-weight:700;font-size:13px;color:var(--red);letter-spacing:.1em}
+.wgrid h4{font-size:18px;font-weight:700;margin:14px 0 8px;text-transform:uppercase;letter-spacing:.02em}
+.wgrid p{color:var(--fg);line-height:1.55;font-size:14.5px}
+.igbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:16px;padding:22px;border:1px solid var(--line);background:linear-gradient(90deg,rgba(204,0,0,.18),transparent 60%)}
+.igbar b{font-family:'DSX',sans-serif;font-size:20px}
+.igbar span{display:block;color:var(--fg);font-size:14px;margin-top:4px}
+
+/* size chips */
+.schips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.schips::-webkit-scrollbar{display:none}
+.schip{flex:none;min-width:40px;padding:7px 10px;border:1px solid var(--line);font-family:'DS','Montserrat',sans-serif;font-size:12.5px;font-weight:700;color:var(--fg);text-align:center}
+.schip.on{background:var(--red);border-color:var(--red);color:#fff}
+.slabel{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dg);margin:10px 0 6px;font-weight:600}
+.gsizes{font-size:11px;color:var(--fg);margin-top:6px;letter-spacing:.04em}
+
+/* sticky mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 52px 52px;gap:1px;background:var(--line);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .35s var(--ease)}
+.mbar.on{transform:none}
+.mbar a,.mbar button{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;background:#111;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.mbar .r{background:var(--red)}
+@media(min-width:900px){.mbar{display:none}}
+.fab{position:fixed;right:28px;bottom:28px;z-index:40;display:none;align-items:center;gap:10px;background:var(--red);color:#fff;padding:16px 20px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 14px 40px rgba(0,0,0,.45);opacity:0;transform:translateY(20px);transition:.35s var(--ease);pointer-events:none}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+.fab:hover{background:var(--red-d)}
+@media(min-width:900px){.fab{display:inline-flex}}
+
+/* lead form */
+.lead{position:fixed;inset:0;z-index:70;pointer-events:none}
+.lead .bd{position:absolute;inset:0;background:rgba(0,0,0,.7);opacity:0;transition:opacity .3s}
+.lead .pn{position:absolute;left:0;right:0;bottom:0;max-height:96svh;overflow-y:auto;background:var(--ink);border-top:3px solid var(--red);transform:translateY(100%);transition:transform .45s var(--ease)}
+@media(min-width:760px){.lead .pn{left:50%;top:50%;bottom:auto;width:560px;max-height:92vh;transform:translate(-50%,-46%);opacity:0;transition:transform .45s var(--ease),opacity .3s}}
+.lead.on{pointer-events:auto}.lead.on .bd{opacity:1}
+.lead.on .pn{transform:none}
+@media(min-width:760px){.lead.on .pn{transform:translate(-50%,-50%);opacity:1}}
+.lead .x{position:absolute;right:12px;top:12px;width:40px;height:40px;display:grid;place-items:center}
+.lead form,.lead .ok{padding:28px 22px 26px}
+.lead h2{font-family:var(--fx);font-weight:700;text-transform:uppercase;font-size:28px;line-height:1}
+html[lang="ru"] .lead h2{font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.02em}
+.lead .fs{color:var(--fg);margin:10px 0 20px;line-height:1.5;font-size:14.5px}
+.fld{display:block;margin-bottom:14px}
+.fld>span{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg);font-weight:600;margin-bottom:7px}
+.fld input,.fld select,.fld textarea{width:100%;background:var(--black);border:1px solid var(--line);color:#fff;font:inherit;font-size:16px;padding:13px 14px;border-radius:0;outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none}
+.fld select{background-image:linear-gradient(45deg,transparent 50%,#bbb 50%),linear-gradient(135deg,#bbb 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.fld textarea{min-height:76px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:#fff}
+.fld.bad input,.fld.bad select{border-color:var(--red)}
+.ferr{display:none;color:#ff5a5a;font-size:12px;margin-top:6px}
+.fld.bad .ferr,.cons.bad .ferr{display:block}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0}
+.seg span{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);cursor:pointer}
+.seg input:checked+span{background:#fff;color:#000}
+.cons{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--fg);margin:16px 0 18px;cursor:pointer}
+.cons input{flex:none;width:18px;height:18px;margin-top:1px;accent-color:var(--red)}
+.cons a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.lead .btn{width:100%}
+.ok{text-align:left}
+.ok .tick{width:56px;height:56px;display:grid;place-items:center;background:var(--red);margin-bottom:18px}
+
+/* legal overlay */
+.legal{position:fixed;inset:0;z-index:80;background:var(--black);overflow-y:auto;display:none}
+.legal.on{display:block;animation:fade .3s var(--ease)}
+.legal .lbar{position:sticky;top:0;background:rgba(15,15,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.legal .lbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.legal .lbar a{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.legal article{max-width:760px;padding:40px 0 80px}
+.legal h1{font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(28px,6vw,44px);line-height:1.05;letter-spacing:-.02em}
+.legal .lg-date{color:var(--dg);font-size:13px;margin-top:10px}
+.legal h3{font-size:16px;font-weight:700;margin:28px 0 10px;text-transform:uppercase;letter-spacing:.04em}
+.legal p,.legal li{color:var(--lg);line-height:1.7;font-size:15px;margin-bottom:10px}
+.legal ul{padding-left:20px}
+footer .legal-links a{display:inline;color:var(--fg);text-decoration:underline;text-underline-offset:2px;margin-right:14px}
+footer .fine{display:grid;gap:10px}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#stock"><b>DUCATI</b><span class="dot"></span><i>UZBEKISTAN</i></a>
-    <div class="lang" id="lang">
-      <button data-l="ru">RU</button><button data-l="uz">UZ</button><button data-l="en">EN</button>
+    <a class="brand" href="#top"><b>DUCATI</b><span class="dot"></span><i>UZBEKISTAN</i></a>
+    <nav class="nav">
+      <a href="#stock" data-t="navStock" data-v="stock"></a>
+      <a href="#order" data-t="navOrder" data-v="order"></a>
+      <a href="#gear" data-t="navGear" data-v="gear"></a>
+    </nav>
+    <div class="tright">
+      <a class="ig" href="https://www.instagram.com/ducatiuz" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <div class="lang" id="lang">
+        <button data-l="ru">RU</button><button data-l="uz">UZ</button><button data-l="en">EN</button>
+      </div>
+      <button class="hbtn" data-lead="other" data-t="lead"></button>
     </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="slash"></div>
+<section class="hero2" id="top">
+  <picture>
+    <source media="(min-width:900px)" srcset="img/wide/xdiavel-black-sq.jpg">
+    <img src="img/wide/xdiavel-black-tall.jpg" alt="Ducati XDiavel V4">
+  </picture>
   <div class="wrap">
     <div class="kicker" data-t="kicker"></div>
     <h1><span data-t="h1a"></span><em data-t="h1b"></em></h1>
     <p class="sub" id="sub"></p>
-    <div class="stats">
+    <div class="hctas">
+      <button class="btn red" data-lead="buy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="heroCta"></span></button>
+      <a class="btn ghostb" href="#stock" data-t="heroSee"></a>
+    </div>
+    <div class="stats" style="margin-top:34px">
       <div><b id="sCount">8</b><span data-t="sBikes"></span></div>
       <div><b id="sMax">−17%</b><span data-t="sOff"></span></div>
-      <div><b>10–20</b><span data-t="sHours"></span></div>
+      <div><b id="sOrd">82</b><span data-t="sOrder"></span></div>
+      <div><b id="sGear">−20%</b><span data-t="sGear"></span></div>
     </div>
   </div>
 </section>
 
-<nav class="tabs">
+<nav class="tabs" id="tabs">
   <div class="wrap">
     <a class="tab" href="#stock" data-v="stock"><span data-t="tStock"></span><sup id="tCount"></sup></a>
     <a class="tab" href="#order" data-v="order"><span data-t="tOrder"></span><sup id="oCount"></sup></a>
@@ -274,6 +446,13 @@ body.lock{overflow:hidden}
   <section class="view" id="v-stock">
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
+    <section class="banner" data-img="multistrada">
+      <picture><source media="(min-width:900px)" srcset="img/wide/multistrada-sq.jpg"><img src="img/wide/multistrada-tall.jpg" alt="" loading="lazy"></picture>
+      <div class="bx"><div>
+        <div class="kicker" data-t="b2k"></div><h2 data-t="b2t"></h2><p data-t="b2p"></p>
+        <a class="btn red" href="#order"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="b2c"></span></a>
+      </div></div>
+    </section>
   </section>
 
   <section class="view" id="v-order">
@@ -284,21 +463,55 @@ body.lock{overflow:hidden}
     </div>
     <div class="chips" id="ochips"></div>
     <div id="orderList"></div>
-    <div style="margin-top:22px"><a class="btn red" id="lnkOrder" href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><span data-t="oCta"></span></a></div>
+    <section class="banner l">
+      <picture><source media="(min-width:900px)" srcset="img/wide/desertx-sq.jpg"><img src="img/wide/desertx-tall.jpg" alt="" loading="lazy"></picture>
+      <div class="bx"><div>
+        <div class="kicker" data-t="b1k"></div><h2 data-t="b1t"></h2><p data-t="b1p"></p>
+        <button class="btn red" data-lead="test"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="b1c"></span></button>
+      </div></div>
+    </section>
   </section>
 
   <section class="view" id="v-gear">
     <div class="intro">
       <div class="kicker" data-t="gKick"></div>
       <h2 data-t="gTitle" style="margin-top:14px"></h2>
-      <p data-t="gText"></p>
+      <p id="gText"></p>
     </div>
     <div class="chips" id="gchips"></div>
+    <div class="slabel" data-t="sizesL"></div>
+    <div class="schips" id="schips"></div>
     <div class="ggrid" id="ggrid"></div>
-    <div class="fam" id="gearCats"></div>
-    <div style="margin-top:22px"><a class="btn red" id="lnkGear" href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><span data-t="gCta"></span></a></div>
+    <section class="banner">
+      <picture><source media="(min-width:900px)" srcset="img/wide/panigale-sq.jpg"><img src="img/wide/panigale-tall.jpg" alt="" loading="lazy"></picture>
+      <div class="bx"><div>
+        <div class="kicker" data-t="b4k"></div><h2 data-t="b4t"></h2><p data-t="b4p"></p>
+        <button class="btn red" data-lead="buy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="leaveReq"></span></button>
+      </div></div>
+    </section>
+  </section>
+
+  <section class="why">
+    <div class="kicker" data-t="wk"></div>
+    <h2 data-t="wt"></h2>
+    <div class="wgrid" id="wgrid"></div>
+    <a class="igbar" href="https://www.instagram.com/ducatiuz" target="_blank" rel="noopener">
+      <div><b>@ducatiuz</b><span data-t="igText"></span></div>
+      <span class="btn ghostb" style="margin:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg><span data-t="ig"></span></span>
+    </a>
   </section>
 </main>
+
+<section class="banner l" style="margin-top:70px" id="final">
+  <picture><source media="(min-width:900px)" srcset="img/wide/hypermotard-sq.jpg"><img src="img/wide/hypermotard-tall.jpg" alt="" loading="lazy"></picture>
+  <div class="bx"><div>
+    <div class="kicker" data-t="b4k"></div><h2 data-t="b4t"></h2><p data-t="b4p"></p>
+    <div class="hctas">
+      <button class="btn red" data-lead="buy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="leaveReq"></span></button>
+      <a class="btn ghostb" href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>Telegram</a>
+    </div>
+  </div></div>
+</section>
 
 <footer>
   <div class="wrap">
@@ -313,6 +526,8 @@ body.lock{overflow:hidden}
       <h4 data-t="fContact"></h4>
       <a class="l" href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener">Telegram · @ducatiuz_sales</a>
       <a class="l" href="tel:+998773430403">+998 77 343 04 03</a>
+      <a class="l" href="https://www.instagram.com/ducatiuz" target="_blank" rel="noopener">Instagram · @ducatiuz</a>
+      <button class="btn red" style="margin-top:16px" data-lead="other"><span data-t="leaveReq"></span></button>
     </div>
     <div>
       <h4 data-t="fCat"></h4>
@@ -320,9 +535,20 @@ body.lock{overflow:hidden}
       <a class="l" href="#order" data-t="tOrder"></a>
       <a class="l" href="#gear" data-t="tGear"></a>
     </div>
-    <div class="fine" data-t="fine"></div>
+    <div class="fine">
+      <div data-t="fine"></div>
+      <div class="legal-links"><a href="#privacy" data-t="privacy"></a><a href="#terms" data-t="terms"></a></div>
+      <div>© 2026 Ducati Uzbekistan · <span data-t="company"></span></div>
+    </div>
   </div>
 </footer>
+
+<div class="mbar" id="mbar">
+  <button class="r" data-lead="other"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="lead"></span></button>
+  <a href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg></a>
+  <a href="tel:+998773430403" aria-label="Call"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></a>
+</div>
+<button class="fab" id="fab" data-lead="other"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="leaveReq"></span></button>
 
 <div class="sheet" id="sheet" aria-hidden="true">
   <div class="bd" data-close></div>
@@ -332,10 +558,41 @@ body.lock{overflow:hidden}
   </div>
 </div>
 
+<div class="lead" id="lead" aria-hidden="true">
+  <div class="bd" data-lclose></div>
+  <div class="pn" role="dialog" aria-modal="true">
+    <button class="x" data-lclose aria-label="close"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14" stroke="#fff" stroke-width="1.6"/></svg></button>
+    <form id="lform" novalidate>
+      <div class="kicker">Ducati Uzbekistan</div>
+      <h2 style="margin-top:14px" data-t="fTitle"></h2>
+      <p class="fs" data-t="fSub"></p>
+      <label class="fld" id="f-name"><span data-t="fName"></span><input name="name" autocomplete="name" maxlength="60"><div class="ferr" data-t="fErrName"></div></label>
+      <label class="fld" id="f-phone"><span data-t="fPhone"></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+998 "><div class="ferr" data-t="fErrPhone"></div></label>
+      <label class="fld"><span data-t="fType"></span><select name="type" id="ftype"></select></label>
+      <label class="fld"><span data-t="fItem"></span><input name="item" id="fitem" maxlength="160"></label>
+      <div class="fld"><span data-t="fHow"></span>
+        <div class="seg">
+          <label><input type="radio" name="how" value="tg" checked><span><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg><i data-t="fHowTg" style="font-style:normal"></i></span></label>
+          <label><input type="radio" name="how" value="call"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><i data-t="fHowCall" style="font-style:normal"></i></span></label>
+        </div>
+      </div>
+      <label class="fld"><span data-t="fComment"></span><textarea name="comment" id="fcomment" maxlength="500"></textarea></label>
+      <label class="cons" id="f-cons"><input type="checkbox" name="consent"><span><span id="consText"></span><div class="ferr" data-t="fErrConsent"></div></span></label>
+      <button class="btn red" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="fSend"></span></button>
+    </form>
+    <div class="ok" id="lok" hidden></div>
+  </div>
+</div>
+
+<div class="legal" id="legal" aria-hidden="true">
+  <div class="lbar"><div class="wrap"><a href="#" id="lback">← <span data-t="back"></span></a><span class="brand"><b style="font-size:15px">DUCATI</b><span class="dot"></span></span></div></div>
+  <div class="wrap"><article id="legalBody"></article></div>
+</div>
+
 <script>
 // ================================================================
 //  DUCATI UZBEKISTAN — данные каталога
-//  status: "showroom" | "transit";  price: null → «цена по запросу»
+//  Цены в сумах с НДС (из $ по курсу ЦБ 12 017,70 на 30.11.2026, округление до 500 000). status: "showroom" | "transit";  price: null → «цена по запросу»
 //  year: null → год не показывается;  img: "" → фирменная заглушка
 //  specs: power (л.с.), torque (Н·м), displacement (см³), weight (кг, без топлива), tank (л), seat (мм)
 // ================================================================
@@ -344,7 +601,7 @@ const STOCK = [
     id: "panigale-v2s", family: "PANIGALE", name: "Panigale V2 S", year: 2026,
     segment: "sport", status: "showroom",
     color: { ru: "Giallo Ducati", uz: "Giallo Ducati", en: "Giallo Ducati" }, hex: "#F2B705",
-    price: 24070, oldPrice: 28100, img: "img/panigale-v2s.jpg",
+    price: 289500000, oldPrice: 337500000, img: "img/panigale-v2s.jpg",
     specs: { power: 120, torque: 93.3, displacement: 890, weight: 176, tank: 15, seat: 837 },
     tagline: {
       ru: "Самая лёгкая Panigale в истории. Новый V2 на 890 см³, гоночная подвеска Öhlins и электроника от старшей Panigale V4: суперспорт, который заводит и на треке, и в городе.",
@@ -361,7 +618,7 @@ const STOCK = [
     id: "xdiavel-v4-red", family: "XDIAVEL", name: "XDiavel V4", year: 2026,
     segment: "cruiser", status: "showroom",
     color: { ru: "Burning Red", uz: "Burning Red", en: "Burning Red" }, hex: "#B3121B",
-    price: 35950, oldPrice: 41950, img: "img/xdiavel-v4-red.jpg",
+    price: 432000000, oldPrice: 504000000, img: "img/xdiavel-v4-red.jpg",
     specs: { power: 168, torque: 126, displacement: 1158, weight: 229, tank: 20, seat: 770 },
     tagline: {
       ru: "Спорт-круизер с сердцем MotoGP. V4 Granturismo на 168 л.с. разгоняет до 100 км/ч меньше чем за 3 секунды, а посадка остаётся расслабленной. Ноги вперёд, все взгляды на тебя.",
@@ -379,7 +636,7 @@ const STOCK = [
     segment: "adventure", status: "showroom",
     edition: { ru: "Travel & Radar · спицованные диски", uz: "Travel & Radar · spitsali disklar", en: "Travel & Radar · spoked wheels" },
     color: { ru: "Ducati Red", uz: "Ducati Red", en: "Ducati Red" }, hex: "#CC0000",
-    price: 37000, oldPrice: 44500, img: "img/multistrada-v4-rally.jpg",
+    price: 444500000, oldPrice: 535000000, img: "img/multistrada-v4-rally.jpg",
     specs: { power: 170, torque: 121, displacement: 1158, tank: 30, seat: "870–890" },
     tagline: {
       ru: "Мотоцикл, чтобы увидеть мир. Бак на 30 литров, радар, спицованные колёса и мотор V4 на 170 л.с. Одинаково уверенно на трассе, на перевале и на грунте.",
@@ -396,7 +653,7 @@ const STOCK = [
     id: "hypermotard-v2", family: "HYPERMOTARD", name: "Hypermotard V2", year: 2026,
     segment: "fun", status: "showroom",
     color: { ru: "Ducati Red", uz: "Ducati Red", en: "Ducati Red" }, hex: "#CC0000",
-    price: 20200, oldPrice: 23550, img: "img/hypermotard-v2.jpg",
+    price: 243000000, oldPrice: 283000000, img: "img/hypermotard-v2.jpg",
     specs: { power: 120, torque: 94, displacement: 890, weight: 180, tank: 12.5, seat: 880 },
     tagline: {
       ru: "Hyper ещё никогда не был таким Hyper. Новый V2 на 120 л.с., минус 13 кг к прошлому поколению и мотард-посадка: создан для улыбки до ушей на каждом повороте.",
@@ -414,7 +671,7 @@ const STOCK = [
     segment: "adventure", status: "showroom",
     edition: { ru: "Новое поколение · мотор V2", uz: "Yangi avlod · V2 dvigatel", en: "New generation · V2 engine" },
     color: null, hex: "#9A8F7A",
-    price: 23500, oldPrice: 27350, img: "img/desertx.jpg",
+    price: 282500000, oldPrice: 328500000, img: "img/desertx.jpg",
     specs: { power: 110, torque: 92, displacement: 890, weight: 209, tank: 18, seat: 880 },
     tagline: {
       ru: "Мечтай смелее. Новое поколение DesertX создано с нуля: самый лёгкий двухцилиндровый мотор Ducati, монококовая рама и электроника с ралли-режимом. Там, где заканчивается асфальт, всё только начинается.",
@@ -431,7 +688,7 @@ const STOCK = [
     id: "scrambler-black", family: "SCRAMBLER", name: "Scrambler Icon Dark", year: 2026,
     segment: "scrambler", status: "showroom", exhaustIncluded: true,
     color: { ru: "Total Black", uz: "Total Black", en: "Total Black" }, hex: "#3A3A3A",
-    price: 16400, oldPrice: 18700, img: "img/scrambler-black.jpg",
+    price: 197000000, oldPrice: 224500000, img: "img/scrambler-black.jpg",
     specs: { power: 73, torque: 65.2, displacement: 803, weight: 176, tank: 14.5, seat: 795 },
     tagline: {
       ru: "Икона стиля и свободы, теперь с голосом Termignoni. Лёгкий, понятный и невероятно харизматичный: идеальный первый Ducati.",
@@ -448,7 +705,7 @@ const STOCK = [
     id: "xdiavel-v4-black", family: "XDIAVEL", name: "XDiavel V4", year: 2026,
     segment: "cruiser", status: "showroom",
     color: { ru: "Black Lava", uz: "Black Lava", en: "Black Lava" }, hex: "#2B2B2B",
-    price: 36300, oldPrice: 42300, img: "img/xdiavel-v4-black.jpg",
+    price: 436000000, oldPrice: 508500000, img: "img/xdiavel-v4-black.jpg",
     specs: { power: 168, torque: 126, displacement: 1158, weight: 229, tank: 20, seat: 770 },
     tagline: {
       ru: "Спорт-круизер с сердцем MotoGP в эксклюзивном цвете Black Lava: глубокий чёрный и абсолютное присутствие. 168 л.с. и разгон до 100 км/ч меньше чем за 3 секунды.",
@@ -480,7 +737,7 @@ const STOCK = [
   }
 ];
 
-// Под заказ: линейка 2027 MY. price — розничная цена с НДС, $, рассчитана по калькуляции дистрибьютора и округлена вверх до $50.
+// Под заказ: линейка 2027 MY. price — розничная цена с НДС в сумах: калькуляция по курсу ЦБ 12 017,70 (30.11.2026), округление вверх до 1 000 000.
 const ORDER = [
  {
   "id": "o4",
@@ -490,7 +747,7 @@ const ORDER = [
   "name": "Multistrada V2",
   "trim": null,
   "color": "Ducati Red",
-  "price": 26350,
+  "price": 317000000,
   "img": ""
  },
  {
@@ -501,7 +758,7 @@ const ORDER = [
   "name": "Multistrada V2 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 29450,
+  "price": 354000000,
   "img": ""
  },
  {
@@ -512,7 +769,7 @@ const ORDER = [
   "name": "Multistrada V2 S",
   "trim": null,
   "color": "Sport Livery",
-  "price": 30000,
+  "price": 361000000,
   "img": ""
  },
  {
@@ -523,7 +780,7 @@ const ORDER = [
   "name": "Multistrada V2 S",
   "trim": "Travel",
   "color": "Ducati Red",
-  "price": 30750,
+  "price": 369000000,
   "img": ""
  },
  {
@@ -534,7 +791,7 @@ const ORDER = [
   "name": "Multistrada V2 S",
   "trim": "Travel",
   "color": "Sport Livery",
-  "price": 31250,
+  "price": 376000000,
   "img": ""
  },
  {
@@ -545,7 +802,7 @@ const ORDER = [
   "name": "Multistrada V4",
   "trim": null,
   "color": "Ducati Red",
-  "price": 31650,
+  "price": 380000000,
   "img": ""
  },
  {
@@ -556,7 +813,7 @@ const ORDER = [
   "name": "Multistrada V4 S",
   "trim": "Essential",
   "color": "Ducati Red",
-  "price": 36200,
+  "price": 435000000,
   "img": ""
  },
  {
@@ -567,7 +824,7 @@ const ORDER = [
   "name": "Multistrada V4 Rally",
   "trim": "Radar",
   "color": "Red",
-  "price": 41850,
+  "price": 503000000,
   "img": "img/multistrada-v4-rally.jpg"
  },
  {
@@ -578,7 +835,7 @@ const ORDER = [
   "name": "Multistrada V4 RS",
   "trim": null,
   "color": "RS Livery",
-  "price": 56600,
+  "price": 680000000,
   "img": ""
  },
  {
@@ -589,7 +846,7 @@ const ORDER = [
   "name": "Multistrada V4 RS Lamborghini",
   "trim": null,
   "color": "Lamborghini Livery",
-  "price": 97950,
+  "price": 1177000000,
   "img": ""
  },
  {
@@ -600,7 +857,7 @@ const ORDER = [
   "name": "Multistrada V4 RS Lamborghini Speciale Clienti",
   "trim": null,
   "color": "Lamborghini Livery",
-  "price": 130500,
+  "price": 1569000000,
   "img": ""
  },
  {
@@ -611,7 +868,7 @@ const ORDER = [
   "name": "Multistrada V4 Grand Tour",
   "trim": null,
   "color": "Grand Tour Livery",
-  "price": 40800,
+  "price": 490000000,
   "img": ""
  },
  {
@@ -622,7 +879,7 @@ const ORDER = [
   "name": "Multistrada V4 Pikes Peak",
   "trim": null,
   "color": "Pikes Peak Livery",
-  "price": 45150,
+  "price": 543000000,
   "img": ""
  },
  {
@@ -633,7 +890,7 @@ const ORDER = [
   "name": "DesertX",
   "trim": null,
   "color": "Matt Star White Silk",
-  "price": 28000,
+  "price": 337000000,
   "img": "img/desertx.jpg"
  },
  {
@@ -644,7 +901,7 @@ const ORDER = [
   "name": "DesertX Rally",
   "trim": null,
   "color": "Livery",
-  "price": 31800,
+  "price": 383000000,
   "img": ""
  },
  {
@@ -655,7 +912,7 @@ const ORDER = [
   "name": "Hypermotard V2",
   "trim": null,
   "color": "Ducati Red",
-  "price": 24200,
+  "price": 291000000,
   "img": "img/hypermotard-v2.jpg"
  },
  {
@@ -666,7 +923,7 @@ const ORDER = [
   "name": "Hypermotard V2 RVE",
   "trim": null,
   "color": "RVE Livery",
-  "price": 25450,
+  "price": 306000000,
   "img": ""
  },
  {
@@ -677,7 +934,7 @@ const ORDER = [
   "name": "Hypermotard V2 SP",
   "trim": null,
   "color": "SP Livery",
-  "price": 30900,
+  "price": 372000000,
   "img": ""
  },
  {
@@ -688,7 +945,7 @@ const ORDER = [
   "name": "Hypermotard 698 Mono",
   "trim": null,
   "color": "Ducati Red",
-  "price": 21650,
+  "price": 260000000,
   "img": ""
  },
  {
@@ -699,7 +956,7 @@ const ORDER = [
   "name": "Hypermotard 698 Mono Nera",
   "trim": null,
   "color": "Thrilling Black",
-  "price": 22200,
+  "price": 267000000,
   "img": ""
  },
  {
@@ -710,7 +967,7 @@ const ORDER = [
   "name": "Hypermotard 698 Mono RVE",
   "trim": null,
   "color": "Graffiti Livery",
-  "price": 23250,
+  "price": 280000000,
   "img": ""
  },
  {
@@ -721,7 +978,7 @@ const ORDER = [
   "name": "Streetfighter V2",
   "trim": null,
   "color": "Ducati Red",
-  "price": 24000,
+  "price": 289000000,
   "img": ""
  },
  {
@@ -732,7 +989,7 @@ const ORDER = [
   "name": "Streetfighter V2 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 26550,
+  "price": 319000000,
   "img": ""
  },
  {
@@ -743,7 +1000,7 @@ const ORDER = [
   "name": "Streetfighter V2 S",
   "trim": null,
   "color": "Ducati Yellow",
-  "price": 26900,
+  "price": 324000000,
   "img": ""
  },
  {
@@ -754,7 +1011,7 @@ const ORDER = [
   "name": "Streetfighter V4",
   "trim": null,
   "color": "Ducati Red",
-  "price": 37100,
+  "price": 446000000,
   "img": ""
  },
  {
@@ -765,7 +1022,7 @@ const ORDER = [
   "name": "Streetfighter V4 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 42950,
+  "price": 517000000,
   "img": ""
  },
  {
@@ -776,7 +1033,7 @@ const ORDER = [
   "name": "Streetfighter V4 SP",
   "trim": null,
   "color": "SP Livery",
-  "price": 54050,
+  "price": 650000000,
   "img": ""
  },
  {
@@ -787,7 +1044,7 @@ const ORDER = [
   "name": "Streetfighter V4 S Corse",
   "trim": null,
   "color": "Corse Livery",
-  "price": 45700,
+  "price": 549000000,
   "img": ""
  },
  {
@@ -798,7 +1055,7 @@ const ORDER = [
   "name": "Monster Dark",
   "trim": null,
   "color": "Dark Stealth",
-  "price": 18900,
+  "price": 227000000,
   "img": ""
  },
  {
@@ -809,7 +1066,7 @@ const ORDER = [
   "name": "Monster",
   "trim": null,
   "color": "Ducati Red",
-  "price": 20200,
+  "price": 243000000,
   "img": ""
  },
  {
@@ -820,7 +1077,7 @@ const ORDER = [
   "name": "Monster",
   "trim": null,
   "color": "Iceberg White",
-  "price": 20400,
+  "price": 246000000,
   "img": ""
  },
  {
@@ -831,7 +1088,7 @@ const ORDER = [
   "name": "Monster",
   "trim": null,
   "color": "Sport Livery",
-  "price": 20750,
+  "price": 249000000,
   "img": ""
  },
  {
@@ -842,7 +1099,7 @@ const ORDER = [
   "name": "Monster+",
   "trim": null,
   "color": "Ducati Red",
-  "price": 20750,
+  "price": 249000000,
   "img": ""
  },
  {
@@ -853,7 +1110,7 @@ const ORDER = [
   "name": "Monster+",
   "trim": null,
   "color": "Iceberg White",
-  "price": 20950,
+  "price": 252000000,
   "img": ""
  },
  {
@@ -864,7 +1121,7 @@ const ORDER = [
   "name": "Monster+",
   "trim": null,
   "color": "Sport Livery",
-  "price": 21250,
+  "price": 256000000,
   "img": ""
  },
  {
@@ -875,7 +1132,7 @@ const ORDER = [
   "name": "Scrambler Icon Dark",
   "trim": null,
   "color": "Dark Stealth",
-  "price": 16900,
+  "price": 203000000,
   "img": "img/scrambler-black.jpg"
  },
  {
@@ -886,7 +1143,7 @@ const ORDER = [
   "name": "Scrambler Icon",
   "trim": null,
   "color": "Red",
-  "price": 17950,
+  "price": 216000000,
   "img": ""
  },
  {
@@ -897,7 +1154,7 @@ const ORDER = [
   "name": "Scrambler Icon",
   "trim": null,
   "color": "62 Yellow",
-  "price": 17950,
+  "price": 216000000,
   "img": ""
  },
  {
@@ -908,7 +1165,7 @@ const ORDER = [
   "name": "Scrambler Icon",
   "trim": null,
   "color": "Livery",
-  "price": 17950,
+  "price": 216000000,
   "img": ""
  },
  {
@@ -919,7 +1176,7 @@ const ORDER = [
   "name": "Scrambler Icon Naked version",
   "trim": null,
   "color": "Naked",
-  "price": 17800,
+  "price": 214000000,
   "img": ""
  },
  {
@@ -930,7 +1187,7 @@ const ORDER = [
   "name": "Scrambler Nightshift",
   "trim": null,
   "color": "Emerald Green",
-  "price": 19450,
+  "price": 234000000,
   "img": ""
  },
  {
@@ -941,7 +1198,7 @@ const ORDER = [
   "name": "Scrambler Full Throttle",
   "trim": null,
   "color": "Storm Green/Dark Gold",
-  "price": 19450,
+  "price": 234000000,
   "img": ""
  },
  {
@@ -952,7 +1209,7 @@ const ORDER = [
   "name": "Panigale V4",
   "trim": null,
   "color": "Ducati Red",
-  "price": 43150,
+  "price": 519000000,
   "img": ""
  },
  {
@@ -963,7 +1220,7 @@ const ORDER = [
   "name": "Panigale V4 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 53500,
+  "price": 643000000,
   "img": ""
  },
  {
@@ -974,7 +1231,7 @@ const ORDER = [
   "name": "Panigale V4 S",
   "trim": null,
   "color": "Livery",
-  "price": 55700,
+  "price": 669000000,
   "img": ""
  },
  {
@@ -985,7 +1242,7 @@ const ORDER = [
   "name": "Panigale V4 SP",
   "trim": null,
   "color": "Winter Test Livery",
-  "price": 63300,
+  "price": 761000000,
   "img": ""
  },
  {
@@ -996,7 +1253,7 @@ const ORDER = [
   "name": "Panigale V4 R",
   "trim": null,
   "color": "R Livery",
-  "price": 79200,
+  "price": 952000000,
   "img": ""
  },
  {
@@ -1007,7 +1264,7 @@ const ORDER = [
   "name": "Panigale V4 2025 MotoGP Replica",
   "trim": null,
   "color": "Livery",
-  "price": 145050,
+  "price": 1743000000,
   "img": ""
  },
  {
@@ -1018,7 +1275,7 @@ const ORDER = [
   "name": "Panigale V2",
   "trim": null,
   "color": "Ducati Red",
-  "price": 25800,
+  "price": 311000000,
   "img": ""
  },
  {
@@ -1029,7 +1286,7 @@ const ORDER = [
   "name": "Panigale V2 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 28350,
+  "price": 341000000,
   "img": ""
  },
  {
@@ -1040,7 +1297,7 @@ const ORDER = [
   "name": "Panigale V2 S",
   "trim": null,
   "color": "Ducati Yellow",
-  "price": 28750,
+  "price": 345000000,
   "img": "img/panigale-v2s.jpg"
  },
  {
@@ -1051,7 +1308,7 @@ const ORDER = [
   "name": "Panigale V2 SP",
   "trim": null,
   "color": "Livery",
-  "price": 30750,
+  "price": 369000000,
   "img": ""
  },
  {
@@ -1062,7 +1319,7 @@ const ORDER = [
   "name": "Panigale V2 MM93",
   "trim": null,
   "color": "Mark Celebrative Livery",
-  "price": 32000,
+  "price": 385000000,
   "img": ""
  },
  {
@@ -1073,7 +1330,7 @@ const ORDER = [
   "name": "Panigale V2 FB63",
   "trim": null,
   "color": "Pecco Celebrative Livery",
-  "price": 32000,
+  "price": 385000000,
   "img": ""
  },
  {
@@ -1084,7 +1341,7 @@ const ORDER = [
   "name": "Diavel V4",
   "trim": null,
   "color": "Ducati Red",
-  "price": 40800,
+  "price": 490000000,
   "img": ""
  },
  {
@@ -1095,7 +1352,7 @@ const ORDER = [
   "name": "Diavel V4",
   "trim": null,
   "color": "Black Roadster Livery",
-  "price": 41150,
+  "price": 495000000,
   "img": ""
  },
  {
@@ -1106,7 +1363,7 @@ const ORDER = [
   "name": "Diavel V4 S",
   "trim": null,
   "color": "Ducati Red",
-  "price": 44800,
+  "price": 538000000,
   "img": ""
  },
  {
@@ -1117,7 +1374,7 @@ const ORDER = [
   "name": "Diavel V4 S",
   "trim": null,
   "color": "Livery",
-  "price": 46950,
+  "price": 565000000,
   "img": ""
  },
  {
@@ -1128,7 +1385,7 @@ const ORDER = [
   "name": "Diavel V4 RS",
   "trim": null,
   "color": "RS Livery",
-  "price": 55300,
+  "price": 665000000,
   "img": ""
  },
  {
@@ -1139,7 +1396,7 @@ const ORDER = [
   "name": "XDiavel V4",
   "trim": null,
   "color": "Burning Red",
-  "price": 42950,
+  "price": 517000000,
   "img": "img/xdiavel-v4-red.jpg"
  },
  {
@@ -1150,7 +1407,7 @@ const ORDER = [
   "name": "XDiavel V4",
   "trim": null,
   "color": "Black Edition",
-  "price": 43300,
+  "price": 521000000,
   "img": ""
  },
  {
@@ -1161,7 +1418,7 @@ const ORDER = [
   "name": "Superleggera V4 Centenario",
   "trim": null,
   "color": "GP26 Rosso Centenario",
-  "price": 239950,
+  "price": 2884000000,
   "img": ""
  },
  {
@@ -1172,7 +1429,7 @@ const ORDER = [
   "name": "Superleggera V4 Centenario Tricolore",
   "trim": null,
   "color": "750 F1 #618",
-  "price": 294450,
+  "price": 3539000000,
   "img": ""
  },
  {
@@ -1183,7 +1440,7 @@ const ORDER = [
   "name": "Panigale V2 S Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 57500,
+  "price": 691000000,
   "img": ""
  },
  {
@@ -1194,7 +1451,7 @@ const ORDER = [
   "name": "XDiavel V4 Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 103000,
+  "price": 1238000000,
   "img": ""
  },
  {
@@ -1205,7 +1462,7 @@ const ORDER = [
   "name": "Multistrada V4 RS Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 103000,
+  "price": 1238000000,
   "img": ""
  },
  {
@@ -1216,7 +1473,7 @@ const ORDER = [
   "name": "DesertX Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 48400,
+  "price": 582000000,
   "img": ""
  },
  {
@@ -1227,7 +1484,7 @@ const ORDER = [
   "name": "Panigale V4 S Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 148700,
+  "price": 1787000000,
   "img": ""
  },
  {
@@ -1238,7 +1495,7 @@ const ORDER = [
   "name": "Streetfighter V4 S Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 103000,
+  "price": 1238000000,
   "img": ""
  },
  {
@@ -1249,7 +1506,7 @@ const ORDER = [
   "name": "Monster Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 39300,
+  "price": 473000000,
   "img": ""
  },
  {
@@ -1260,7 +1517,7 @@ const ORDER = [
   "name": "Diavel V4 RS Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 103000,
+  "price": 1238000000,
   "img": ""
  },
  {
@@ -1271,7 +1528,7 @@ const ORDER = [
   "name": "Hypermotard V2 SP Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 44800,
+  "price": 538000000,
   "img": ""
  },
  {
@@ -1282,7 +1539,7 @@ const ORDER = [
   "name": "Scrambler 800 Nightshift Centenario",
   "trim": null,
   "color": "Centenario Livery",
-  "price": 37450,
+  "price": 450000000,
   "img": ""
  },
  {
@@ -1293,7 +1550,7 @@ const ORDER = [
   "name": "Desmo250MX",
   "trim": null,
   "color": "Ducati Red",
-  "price": 19450,
+  "price": 234000000,
   "img": ""
  },
  {
@@ -1304,7 +1561,7 @@ const ORDER = [
   "name": "Desmo250MX Factory",
   "trim": null,
   "color": "Ducati Red",
-  "price": 22000,
+  "price": 265000000,
   "img": ""
  },
  {
@@ -1315,7 +1572,7 @@ const ORDER = [
   "name": "Desmo250EDX",
   "trim": null,
   "color": "Ducati Red",
-  "price": 20000,
+  "price": 241000000,
   "img": ""
  },
  {
@@ -1326,7 +1583,7 @@ const ORDER = [
   "name": "Desmo450EDS",
   "trim": null,
   "color": "Ducati Red",
-  "price": 21050,
+  "price": 253000000,
   "img": ""
  },
  {
@@ -1337,7 +1594,7 @@ const ORDER = [
   "name": "Desmo450SM",
   "trim": null,
   "color": "Ducati Red",
-  "price": 22350,
+  "price": 269000000,
   "img": ""
  },
  {
@@ -1348,7 +1605,7 @@ const ORDER = [
   "name": "Desmo450MX",
   "trim": null,
   "color": "Ducati Red",
-  "price": 20900,
+  "price": 252000000,
   "img": ""
  },
  {
@@ -1359,7 +1616,7 @@ const ORDER = [
   "name": "Desmo450MX Factory",
   "trim": null,
   "color": "Racing Livery",
-  "price": 24000,
+  "price": 289000000,
   "img": ""
  },
  {
@@ -1370,7 +1627,7 @@ const ORDER = [
   "name": "Desmo450EDX",
   "trim": null,
   "color": "Ducati Red",
-  "price": 22000,
+  "price": 265000000,
   "img": ""
  },
  {
@@ -1381,11 +1638,11 @@ const ORDER = [
   "name": "Desmo250EDS",
   "trim": null,
   "color": null,
-  "price": 20550,
+  "price": 247000000,
   "img": ""
  }
 ];
-// Экипировка: цена — розничная, sale — со скидкой 15%. Суммы в сумах.
+// Экипировка (файл от 30.11.2026): price — розничная, sale — акционная. Суммы в сумах.
 const GEAR = [
  {
   "id": "981085250",
@@ -1395,9 +1652,15 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": "50",
-  "price": 11839000,
-  "sale": 10063150,
+  "sizes": [
+   "50",
+   "52",
+   "54",
+   "56",
+   "58"
+  ],
+  "price": 10832000,
+  "sale": 8665600,
   "img": "img/gear/981085250.jpg"
  },
  {
@@ -1409,9 +1672,12 @@ const GEAR = [
    "leather",
    "perf"
   ],
-  "size": null,
-  "price": 14188909,
-  "sale": 12060573,
+  "sizes": [
+   "48",
+   "50"
+  ],
+  "price": 14189000,
+  "sale": 11351200,
   "img": "img/gear/981074448.jpg"
  },
  {
@@ -1422,9 +1688,13 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": null,
-  "price": 8330698,
-  "sale": 7081093,
+  "sizes": [
+   "48",
+   "50",
+   "58"
+  ],
+  "price": 8330000,
+  "sale": 6664000,
   "img": "img/gear/981075158.jpg"
  },
  {
@@ -1433,9 +1703,11 @@ const GEAR = [
   "name": "Ducati Corse Fighter C2 Jacket",
   "art": "981074756",
   "tags": [],
-  "size": null,
-  "price": 10392471,
-  "sale": 8833600,
+  "sizes": [
+   "56"
+  ],
+  "price": 10393000,
+  "sale": 8314400,
   "img": "img/gear/981074756.jpg"
  },
  {
@@ -1447,9 +1719,11 @@ const GEAR = [
    "leather",
    "lady"
   ],
-  "size": null,
-  "price": 8173679,
-  "sale": 6947627,
+  "sizes": [
+   "44"
+  ],
+  "price": 8174000,
+  "sale": 6459200,
   "img": "img/gear/981075244.jpg"
  },
  {
@@ -1461,9 +1735,11 @@ const GEAR = [
    "textile",
    "men"
   ],
-  "size": null,
-  "price": 7667367,
-  "sale": 6517262,
+  "sizes": [
+   "48"
+  ],
+  "price": 7668000,
+  "sale": 6134400,
   "img": "img/gear/981073548.jpg"
  },
  {
@@ -1474,9 +1750,12 @@ const GEAR = [
   "tags": [
    "men"
   ],
-  "size": null,
+  "sizes": [
+   "M",
+   "L"
+  ],
   "price": 3713000,
-  "sale": 3156050,
+  "sale": 2970400,
   "img": "img/gear/981092604.jpg"
  },
  {
@@ -1487,9 +1766,11 @@ const GEAR = [
   "tags": [
    "textile"
   ],
-  "size": null,
-  "price": 4185765,
-  "sale": 3557900,
+  "sizes": [
+   "L"
+  ],
+  "price": 4185000,
+  "sale": 3348000,
   "img": "img/gear/981092525.jpg"
  },
  {
@@ -1500,9 +1781,11 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": null,
-  "price": 31721218,
-  "sale": 26963035,
+  "sizes": [
+   "50"
+  ],
+  "price": 31722000,
+  "sale": 25377600,
   "img": "img/gear/981074050.jpg"
  },
  {
@@ -1514,9 +1797,11 @@ const GEAR = [
    "leather",
    "perf"
   ],
-  "size": null,
-  "price": 45616546,
-  "sale": 38774064,
+  "sizes": [
+   "52"
+  ],
+  "price": 45617000,
+  "sale": 36493600,
   "img": "img/gear/981085952.jpg"
  },
  {
@@ -1528,9 +1813,13 @@ const GEAR = [
    "textile",
    "men"
   ],
-  "size": null,
-  "price": 6682693,
-  "sale": 5680289,
+  "sizes": [
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "price": 6584000,
+  "sale": 5267200,
   "img": "img/gear/981092686.jpg"
  },
  {
@@ -1541,9 +1830,12 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": null,
-  "price": 7894610,
-  "sale": 6710418,
+  "sizes": [
+   "52",
+   "58"
+  ],
+  "price": 7778000,
+  "sale": 6222400,
   "img": "img/gear/981093958.jpg"
  },
  {
@@ -1554,9 +1846,13 @@ const GEAR = [
   "tags": [
    "men"
   ],
-  "size": null,
-  "price": 4282505,
-  "sale": 3640129,
+  "sizes": [
+   "34",
+   "36",
+   "38"
+  ],
+  "price": 4219000,
+  "sale": 3375200,
   "img": "img/gear/981093738.jpg"
  },
  {
@@ -1567,9 +1863,12 @@ const GEAR = [
   "tags": [
    "lady"
   ],
-  "size": null,
-  "price": 4308650,
-  "sale": 3662352,
+  "sizes": [
+   "27",
+   "28"
+  ],
+  "price": 4309000,
+  "sale": 3447200,
   "img": "img/gear/981076428.jpg"
  },
  {
@@ -1580,9 +1879,12 @@ const GEAR = [
   "tags": [
    "men"
   ],
-  "size": null,
-  "price": 3762803,
-  "sale": 3198383,
+  "sizes": [
+   "32",
+   "38"
+  ],
+  "price": 3706000,
+  "sale": 2964800,
   "img": "img/gear/981076138.jpg"
  },
  {
@@ -1591,9 +1893,11 @@ const GEAR = [
   "name": "Theme C2 Boots",
   "art": "981076043",
   "tags": [],
-  "size": null,
-  "price": 4255533,
-  "sale": 3617203,
+  "sizes": [
+   "43"
+  ],
+  "price": 4475000,
+  "sale": 3580000,
   "img": "img/gear/981076043.jpg"
  },
  {
@@ -1602,9 +1906,12 @@ const GEAR = [
   "name": "Strada C2 Boots",
   "art": "981073842",
   "tags": [],
-  "size": null,
-  "price": 6366792,
-  "sale": 5411773,
+  "sizes": [
+   "42",
+   "43"
+  ],
+  "price": 7185000,
+  "sale": 5748000,
   "img": "img/gear/981073842.jpg"
  },
  {
@@ -1615,9 +1922,11 @@ const GEAR = [
   "tags": [
    "wp"
   ],
-  "size": null,
-  "price": 9018049,
-  "sale": 7665342,
+  "sizes": [
+   "43"
+  ],
+  "price": 9020000,
+  "sale": 7216000,
   "img": "img/gear/981085543.jpg"
  },
  {
@@ -1628,9 +1937,15 @@ const GEAR = [
   "tags": [
    "gtx"
   ],
-  "size": null,
-  "price": 5331873,
-  "sale": 4532092,
+  "sizes": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "price": 5332000,
+  "sale": 4265600,
   "img": "img/gear/981085645.jpg"
  },
  {
@@ -1639,9 +1954,14 @@ const GEAR = [
   "name": "Downtown C2 Shoes",
   "art": "981075741",
   "tags": [],
-  "size": null,
-  "price": 4032950,
-  "sale": 3428008,
+  "sizes": [
+   "41",
+   "42",
+   "43",
+   "44"
+  ],
+  "price": 4330000,
+  "sale": 3464000,
   "img": "img/gear/981075741.jpg"
  },
  {
@@ -1652,9 +1972,11 @@ const GEAR = [
   "tags": [
    "ece"
   ],
-  "size": null,
-  "price": 11465785,
-  "sale": 9745917,
+  "sizes": [
+   "L"
+  ],
+  "price": 12065000,
+  "sale": 9652000,
   "img": "img/gear/981088075.jpg"
  },
  {
@@ -1665,9 +1987,11 @@ const GEAR = [
   "tags": [
    "ece"
   ],
-  "size": null,
+  "sizes": [
+   "XL"
+  ],
   "price": 15820000,
-  "sale": 13447000,
+  "sale": 12656000,
   "img": "img/gear/981088416.jpg"
  },
  {
@@ -1678,10 +2002,12 @@ const GEAR = [
   "tags": [
    "ece"
   ],
-  "size": null,
+  "sizes": [
+   "L"
+  ],
   "price": 7650000,
-  "sale": 6502500,
-  "img": ""
+  "sale": 6120000,
+  "img": "img/gear/981088325.jpg"
  },
  {
   "id": "981071937",
@@ -1689,9 +2015,11 @@ const GEAR = [
   "name": "Ducati Corse City C2 Shoes",
   "art": "981071937",
   "tags": [],
-  "size": null,
-  "price": 4330822,
-  "sale": 3681199,
+  "sizes": [
+   "37"
+  ],
+  "price": 4330000,
+  "sale": 3464000,
   "img": "img/gear/981071937.jpg"
  },
  {
@@ -1702,9 +2030,12 @@ const GEAR = [
   "tags": [
    "gtx"
   ],
-  "size": null,
+  "sizes": [
+   "M",
+   "L"
+  ],
   "price": 4296000,
-  "sale": 3651600,
+  "sale": 3436800,
   "img": "img/gear/981088044.jpg"
  },
  {
@@ -1715,9 +2046,11 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": null,
-  "price": 7639061,
-  "sale": 6493202,
+  "sizes": [
+   "S"
+  ],
+  "price": 7637000,
+  "sale": 6109600,
   "img": "img/gear/981088573.jpg"
  },
  {
@@ -1728,50 +2061,160 @@ const GEAR = [
   "tags": [
    "leather"
   ],
-  "size": "L",
-  "price": 3087491,
-  "sale": 2624367,
+  "sizes": [
+   "L"
+  ],
+  "price": 3742000,
+  "sale": 2993600,
   "img": "img/gear/981077075.jpg"
- },
- {
-  "id": "981092276",
-  "cat": "mx",
-  "name": "Desmo MX Vest",
-  "art": "981092276",
-  "tags": [],
-  "size": "XL",
-  "price": 2450809,
-  "sale": 2083188,
-  "img": "img/gear/981092276.jpg"
- },
- {
-  "id": "981095706",
-  "cat": "mx",
-  "name": "Desmo MX Jersey",
-  "art": "981095706",
-  "tags": [],
-  "size": "XL",
-  "price": 1352124,
-  "sale": 1149305,
-  "img": "img/gear/981095706.jpg"
- },
- {
-  "id": "981091434",
-  "cat": "mx",
-  "name": "Desmo MX Trousers",
-  "art": "981091434",
-  "tags": [],
-  "size": null,
-  "price": null,
-  "sale": null,
-  "img": "img/gear/981091434.jpg"
  }
 ];
 
 </script>
 <script>
-const TG_URL = "https://t.me/ducatiuz_sales";
+// Юридические тексты. Оператор — ИП ООО «TOSHTAN AUTO». Редакция от 30.11.2026.
+const LEGAL = {
+privacy: {
+ru: `<h1>Политика конфиденциальности</h1>
+<p class="lg-date">Редакция от 30 ноября 2026 года</p>
+<h3>1. Оператор данных</h3>
+<p>Оператором персональных данных является ИП ООО «TOSHTAN AUTO» (ИНН 310614155), официальный представитель Ducati в Узбекистане (далее — «Ducati Uzbekistan», «мы»). Адрес: г. Ташкент, Шайхантахурский район, ул. Заргар, 4.</p>
+<p>Политика действует в отношении сайта-каталога Ducati Uzbekistan (далее — «Сайт») и разработана в соответствии с Законом Республики Узбекистан «О персональных данных».</p>
+<h3>2. Какие данные мы получаем</h3>
+<p>Через форму заявки и кнопки связи вы можете передать нам: имя, номер телефона, тип обращения (покупка, тест-драйв, заказ, экипировка, сервис и др.), название и артикул интересующего товара, выбранный размер, предпочтительный способ связи, комментарий, язык интерфейса, а также дату и время обращения.</p>
+<p>Мы не запрашиваем паспортные, банковские данные, сведения о здоровье и иные специальные категории персональных данных. Пожалуйста, не указывайте их в комментарии.</p>
+<h3>3. Цели обработки</h3>
+<ul><li>обработка заявок и обратная связь с вами;</li><li>консультации по мотоциклам, экипировке и сервису;</li><li>подтверждение цены, наличия и сроков поставки;</li><li>запись на тест-драйв;</li><li>учёт обращений и улучшение качества обслуживания.</li></ul>
+<h3>4. Как передаются данные</h3>
+<p>Заявка передаётся менеджеру Ducati Uzbekistan одним из способов: через мессенджер Telegram (сообщение отправляете вы сами из своего аккаунта) или через защищённую форму обработки заявок. Доступ к данным имеют только уполномоченные сотрудники, которым они нужны для работы с вашим обращением.</p>
+<p>Мы не продаём и не передаём ваши данные третьим лицам в рекламных целях. Передача возможна только в случаях, предусмотренных законодательством Республики Узбекистан.</p>
+<h3>5. Срок хранения</h3>
+<p>Данные хранятся столько, сколько необходимо для работы с обращением и выполнения требований законодательства, после чего удаляются или обезличиваются.</p>
+<h3>6. Ваши права</h3>
+<p>Вы можете запросить сведения о ваших данных, их уточнение, прекращение обработки или удаление в случаях, предусмотренных законом. Для этого свяжитесь с нами по телефону +998 77 343 04 03, в Telegram @ducatiuz_sales или в Instagram @ducatiuz.</p>
+<h3>7. Согласие</h3>
+<p>Отправляя заявку с отметкой о согласии, вы подтверждаете, что ознакомились с настоящей Политикой и даёте согласие на обработку указанных вами данных в целях, перечисленных в разделе 3. Согласие можно отозвать, обратившись к нам по контактам из раздела 6.</p>
+<h3>8. Cookie и технические данные</h3>
+<p>Сайт не использует cookie для рекламы и аналитики. В памяти браузера сохраняется только выбранный язык интерфейса. Для работы Сайта используются сторонние сервисы — хостинг GitHub Pages, шрифты Google Fonts и библиотека Telegram Web App; они могут получать технические данные (IP-адрес, тип браузера) в соответствии со своими правилами.</p>
+<h3>9. Изменения</h3>
+<p>Мы можем обновлять Политику. Актуальная редакция всегда доступна на Сайте.</p>`,
+uz: `<h1>Maxfiylik siyosati</h1>
+<p class="lg-date">2026-yil 30-noyabrdagi tahrir</p>
+<h3>1. Ma’lumotlar operatori</h3>
+<p>Shaxsga doir ma’lumotlar operatori — «TOSHTAN AUTO» MChJ XK (STIR 310614155), O‘zbekistondagi rasmiy Ducati vakili (keyingi o‘rinlarda — «Ducati Uzbekistan», «biz»). Manzil: Toshkent sh., Shayxontohur tumani, Zargar ko‘chasi, 4.</p>
+<p>Siyosat Ducati Uzbekistan katalog saytiga (keyingi o‘rinlarda — «Sayt») nisbatan amal qiladi va O‘zbekiston Respublikasining «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonuniga muvofiq ishlab chiqilgan.</p>
+<h3>2. Qanday ma’lumotlarni olamiz</h3>
+<p>Ariza shakli va bog‘lanish tugmalari orqali siz bizga quyidagilarni yuborishingiz mumkin: ism, telefon raqami, murojaat turi (xarid, test-drayv, buyurtma, ekipirovka, servis va b.), qiziqtirgan mahsulot nomi va artikuli, tanlangan o‘lcham, afzal ko‘rgan bog‘lanish usuli, izoh, interfeys tili, murojaat sanasi va vaqti.</p>
+<p>Biz pasport, bank ma’lumotlari, sog‘liq haqidagi va boshqa maxsus toifadagi ma’lumotlarni so‘ramaymiz. Iltimos, ularni izohda ko‘rsatmang.</p>
+<h3>3. Ishlov berish maqsadlari</h3>
+<ul><li>arizalarni ko‘rib chiqish va siz bilan bog‘lanish;</li><li>mototsikllar, ekipirovka va servis bo‘yicha maslahat;</li><li>narx, mavjudlik va yetkazish muddatlarini tasdiqlash;</li><li>test-drayvga yozish;</li><li>murojaatlarni hisobga olish va xizmat sifatini yaxshilash.</li></ul>
+<h3>4. Ma’lumotlar qanday uzatiladi</h3>
+<p>Ariza Ducati Uzbekistan menejeriga quyidagi usullardan biri bilan uzatiladi: Telegram messenjeri orqali (xabarni o‘z akkauntingizdan o‘zingiz yuborasiz) yoki arizalarni qayta ishlashning himoyalangan shakli orqali. Ma’lumotlarga faqat murojaatingiz bilan ishlash uchun zarur bo‘lgan vakolatli xodimlar kirish huquqiga ega.</p>
+<p>Biz ma’lumotlaringizni sotmaymiz va reklama maqsadida uchinchi shaxslarga bermaymiz. Uzatish faqat O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan hollarda mumkin.</p>
+<h3>5. Saqlash muddati</h3>
+<p>Ma’lumotlar murojaat bilan ishlash va qonun talablarini bajarish uchun zarur bo‘lgan muddat davomida saqlanadi, so‘ngra o‘chiriladi yoki anonimlashtiriladi.</p>
+<h3>6. Sizning huquqlaringiz</h3>
+<p>Qonunda nazarda tutilgan hollarda ma’lumotlaringiz haqida axborot olish, ularni aniqlashtirish, ishlov berishni to‘xtatish yoki o‘chirishni so‘rashingiz mumkin. Buning uchun +998 77 343 04 03 telefoni, Telegram @ducatiuz_sales yoki Instagram @ducatiuz orqali bog‘laning.</p>
+<h3>7. Rozilik</h3>
+<p>Rozilik belgisi bilan ariza yuborib, siz ushbu Siyosat bilan tanishganingizni tasdiqlaysiz va ko‘rsatilgan ma’lumotlaringizga 3-bo‘limdagi maqsadlarda ishlov berishga rozilik bildirasiz. Rozilikni 6-bo‘limdagi kontaktlar orqali qaytarib olishingiz mumkin.</p>
+<h3>8. Cookie va texnik ma’lumotlar</h3>
+<p>Sayt reklama va analitika uchun cookie fayllardan foydalanmaydi. Brauzer xotirasida faqat tanlangan interfeys tili saqlanadi. Sayt ishlashi uchun uchinchi tomon xizmatlaridan foydalaniladi — GitHub Pages xostingi, Google Fonts shriftlari va Telegram Web App kutubxonasi; ular o‘z qoidalariga muvofiq texnik ma’lumotlarni (IP-manzil, brauzer turi) olishi mumkin.</p>
+<h3>9. O‘zgartirishlar</h3>
+<p>Biz Siyosatni yangilashimiz mumkin. Amaldagi tahrir har doim Saytda mavjud.</p>`,
+en: `<h1>Privacy Policy</h1>
+<p class="lg-date">Version of 30 November 2026</p>
+<h3>1. Data controller</h3>
+<p>Personal data is controlled by TOSHTAN AUTO LLC (TIN 310614155), the official Ducati representative in Uzbekistan ("Ducati Uzbekistan", "we"). Address: 4 Zargar street, Shaykhantakhur district, Tashkent.</p>
+<p>This Policy applies to the Ducati Uzbekistan catalogue website (the "Site") and follows the Law of the Republic of Uzbekistan "On Personal Data".</p>
+<h3>2. What data we receive</h3>
+<p>Through the request form and contact buttons you may send us: your name, phone number, request type (purchase, test ride, order, apparel, service, etc.), the name and item number of the product you are interested in, the selected size, your preferred contact method, a comment, the interface language, and the date and time of the request.</p>
+<p>We do not ask for passport, banking, health or other special categories of data. Please do not include them in your comment.</p>
+<h3>3. Purposes</h3>
+<ul><li>handling requests and contacting you;</li><li>advice on motorcycles, apparel and service;</li><li>confirming prices, availability and delivery times;</li><li>booking test rides;</li><li>keeping records of requests and improving our service.</li></ul>
+<h3>4. How data is transferred</h3>
+<p>Your request reaches a Ducati Uzbekistan manager in one of two ways: via Telegram (you send the message yourself from your own account) or via a secure request-handling form. Only authorised staff who need the data to handle your request can access it.</p>
+<p>We do not sell your data or share it with third parties for advertising. Data may be disclosed only where required by the law of the Republic of Uzbekistan.</p>
+<h3>5. Retention</h3>
+<p>Data is kept as long as needed to handle your request and meet legal requirements, then deleted or anonymised.</p>
+<h3>6. Your rights</h3>
+<p>Where the law allows, you may request information about your data, its correction, a stop to processing or its deletion. Contact us at +998 77 343 04 03, on Telegram @ducatiuz_sales or on Instagram @ducatiuz.</p>
+<h3>7. Consent</h3>
+<p>By sending a request with the consent box ticked, you confirm that you have read this Policy and agree to the processing of the data you provide for the purposes listed in section 3. You may withdraw consent using the contacts in section 6.</p>
+<h3>8. Cookies and technical data</h3>
+<p>The Site does not use advertising or analytics cookies. Only your chosen interface language is stored in your browser. The Site relies on third-party services — GitHub Pages hosting, Google Fonts and the Telegram Web App library — which may receive technical data (IP address, browser type) under their own terms.</p>
+<h3>9. Changes</h3>
+<p>We may update this Policy. The current version is always available on the Site.</p>`
+},
+terms: {
+ru: `<h1>Пользовательское соглашение</h1>
+<p class="lg-date">Редакция от 30 ноября 2026 года</p>
+<h3>1. Общие положения</h3>
+<p>Сайт-каталог Ducati Uzbekistan (далее — «Сайт») принадлежит ИП ООО «TOSHTAN AUTO» (ИНН 310614155), г. Ташкент, ул. Заргар, 4. Используя Сайт или отправляя заявку, вы подтверждаете, что ознакомились с настоящим Соглашением и Политикой конфиденциальности.</p>
+<h3>2. Назначение Сайта</h3>
+<p>Сайт содержит информацию о мотоциклах Ducati в наличии и под заказ, экипировке и действующих предложениях, а также позволяет оставить заявку, уточнить цену и наличие или получить консультацию менеджера.</p>
+<p>Информация на Сайте носит справочный характер и не является публичной офертой. Наличие товара, окончательная цена, комплектация и сроки поставки подтверждаются менеджером и фиксируются в договоре.</p>
+<h3>3. Цены</h3>
+<p>Цены указаны в национальной валюте — сумах. Цены на мотоциклы указаны с НДС. Цены могут меняться, в том числе в связи с изменением курса валют, условий поставки или окончанием акции. Акционные цены действуют до окончания запаса товара.</p>
+<h3>4. Заявки</h3>
+<p>В заявке вы можете указать имя, телефон, интересующий товар и другую информацию. Отправляя заявку, вы подтверждаете достоверность данных и соглашаетесь на связь с вами представителями Ducati Uzbekistan по указанным контактам.</p>
+<h3>5. Интеллектуальная собственность</h3>
+<p>Товарные знаки Ducati, логотипы, изображения, тексты и другие материалы Сайта охраняются законом. Их использование без разрешения правообладателей не допускается. Изображения носят иллюстративный характер; фактический вид товара может отличаться.</p>
+<h3>6. Ограничение ответственности</h3>
+<p>Мы стараемся поддерживать информацию в актуальном состоянии, но не гарантируем отсутствие технических ошибок и неточностей, бесперебойную работу Сайта и постоянное наличие товара.</p>
+<h3>7. Изменения</h3>
+<p>Соглашение может быть изменено без предварительного уведомления. Новая редакция вступает в силу с момента публикации на Сайте.</p>
+<h3>8. Контакты</h3>
+<p>Телефон: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
+uz: `<h1>Foydalanuvchi kelishuvi</h1>
+<p class="lg-date">2026-yil 30-noyabrdagi tahrir</p>
+<h3>1. Umumiy qoidalar</h3>
+<p>Ducati Uzbekistan katalog sayti (keyingi o‘rinlarda — «Sayt») «TOSHTAN AUTO» MChJ XK (STIR 310614155), Toshkent sh., Zargar ko‘chasi, 4 ga tegishli. Saytdan foydalanib yoki ariza yuborib, siz ushbu Kelishuv va Maxfiylik siyosati bilan tanishganingizni tasdiqlaysiz.</p>
+<h3>2. Saytning maqsadi</h3>
+<p>Saytda mavjud va buyurtma asosidagi Ducati mototsikllari, ekipirovka va amaldagi takliflar haqida ma’lumot berilgan, shuningdek ariza qoldirish, narx va mavjudlikni aniqlashtirish yoki menejer maslahatini olish imkoni mavjud.</p>
+<p>Saytdagi ma’lumotlar ma’lumotnoma xarakteriga ega va ommaviy oferta hisoblanmaydi. Mahsulot mavjudligi, yakuniy narx, komplektatsiya va yetkazish muddatlari menejer tomonidan tasdiqlanadi va shartnomada qayd etiladi.</p>
+<h3>3. Narxlar</h3>
+<p>Narxlar milliy valyutada — so‘mda ko‘rsatilgan. Mototsikl narxlari QQS bilan ko‘rsatilgan. Narxlar, jumladan valyuta kursi, yetkazib berish shartlari o‘zgarishi yoki aksiya tugashi munosabati bilan o‘zgarishi mumkin. Aksiya narxlari mahsulot zaxirasi tugaguncha amal qiladi.</p>
+<h3>4. Arizalar</h3>
+<p>Arizada ismingiz, telefoningiz, qiziqtirgan mahsulot va boshqa ma’lumotlarni ko‘rsatishingiz mumkin. Ariza yuborib, siz ma’lumotlarning to‘g‘riligini tasdiqlaysiz va Ducati Uzbekistan vakillari ko‘rsatilgan kontaktlar orqali siz bilan bog‘lanishiga rozilik bildirasiz.</p>
+<h3>5. Intellektual mulk</h3>
+<p>Ducati tovar belgilari, logotiplar, rasmlar, matnlar va Saytning boshqa materiallari qonun bilan himoyalangan. Ulardan huquq egalarining ruxsatisiz foydalanishga yo‘l qo‘yilmaydi. Rasmlar illyustrativ xarakterga ega; mahsulotning haqiqiy ko‘rinishi farq qilishi mumkin.</p>
+<h3>6. Javobgarlikni cheklash</h3>
+<p>Biz ma’lumotlarni dolzarb holatda saqlashga harakat qilamiz, biroq texnik xatolar va noaniqliklar yo‘qligini, Saytning uzluksiz ishlashini va mahsulotning doimiy mavjudligini kafolatlamaymiz.</p>
+<h3>7. O‘zgartirishlar</h3>
+<p>Kelishuv oldindan xabar berilmasdan o‘zgartirilishi mumkin. Yangi tahrir Saytda e’lon qilingan paytdan kuchga kiradi.</p>
+<h3>8. Kontaktlar</h3>
+<p>Telefon: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
+en: `<h1>User Agreement</h1>
+<p class="lg-date">Version of 30 November 2026</p>
+<h3>1. General</h3>
+<p>The Ducati Uzbekistan catalogue website (the "Site") belongs to TOSHTAN AUTO LLC (TIN 310614155), 4 Zargar street, Tashkent. By using the Site or sending a request, you confirm that you have read this Agreement and the Privacy Policy.</p>
+<h3>2. Purpose of the Site</h3>
+<p>The Site provides information on Ducati motorcycles in stock and to order, apparel and current offers, and lets you send a request, check prices and availability, or get advice from a manager.</p>
+<p>Information on the Site is for reference only and is not a public offer. Availability, final price, specification and delivery time are confirmed by a manager and set out in the contract.</p>
+<h3>3. Prices</h3>
+<p>Prices are shown in the national currency, Uzbek sum. Motorcycle prices include VAT. Prices may change, including due to exchange-rate movements, supply terms or the end of an offer. Offer prices apply while stock lasts.</p>
+<h3>4. Requests</h3>
+<p>In a request you may give your name, phone number, the product you are interested in and other details. By sending it, you confirm the data is accurate and agree to be contacted by Ducati Uzbekistan using the details you provide.</p>
+<h3>5. Intellectual property</h3>
+<p>Ducati trademarks, logos, images, texts and other Site materials are protected by law and may not be used without the right holders' permission. Images are for illustration; actual products may differ.</p>
+<h3>6. Limitation of liability</h3>
+<p>We try to keep information up to date but do not guarantee the absence of technical errors or inaccuracies, uninterrupted operation of the Site, or continuous product availability.</p>
+<h3>7. Changes</h3>
+<p>This Agreement may be changed without prior notice. A new version takes effect when published on the Site.</p>
+<h3>8. Contacts</h3>
+<p>Phone: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`
+}
+};
+
+</script>
+<script>
+// ===== Ducati Uzbekistan showroom app (v2, 30.11.2026) =====
+const TG_USER = "ducatiuz_sales";
+const TG_URL = "https://t.me/" + TG_USER;
 const PHONE = "+998 77 343 04 03", PHONE_HREF = "tel:+998773430403";
+// Адрес приёма заявок (например, Google Apps Script). Пусто → заявка уходит менеджеру через Telegram.
+const LEAD_ENDPOINT = "";
+
 const ICON_TG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg>';
 const ICON_PH = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>';
 const ICON_AR = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -1844,17 +2287,119 @@ const T = {
   fine:"Motorcycle prices in US dollars incl. VAT; apparel prices in UZS. Autumn offer valid while stock lasts. Specifications according to Ducati. Images are for illustration purposes.",
   year:"model year"}
 };
-const FAMILIES = ["Panigale","Streetfighter","Monster","Multistrada","DesertX","Diavel","XDiavel","Hypermotard","Scrambler","Off-Road"];
 
-let L = "ru", VIEW = "stock", SEG = "all";
+// Новые и обновлённые строки (30.11.2026)
+const T2 = {
+ ru:{
+  kicker:"Официальный дилер Ducati · Tashkent City",h1a:"Ducati",h1b:"в Ташкенте",
+  sub:"Мотоциклы в наличии со скидкой до {n}%, любая модель 2027 года под заказ и оригинальная экипировка.",
+  heroCta:"Оставить заявку",heroSee:"Смотреть мотоциклы",
+  sBikes:"байков в наличии",sOff:"скидка на сток",sOrder:"моделей под заказ",sGear:"скидка на экипировку",
+  navStock:"Мотоциклы",navOrder:"Под заказ",navGear:"Экипировка",lead:"Заявка",
+  gText:"Оригинальная экипировка Ducati в наличии в салоне. Сейчас на всю экипировку скидка {n}%.",
+  sizesAll:"Все размеры",sizesL:"Размеры в наличии",pickSize:"Выберите размер",
+  askStock:"Узнать наличие",leaveReq:"Оставить заявку",
+  fine:"Все цены указаны в сумах. Цены на мотоциклы включают НДС. Акционные цены действуют до окончания стока. Цены под заказ — для 2027 модельного года и могут меняться вместе с курсом. Характеристики по данным Ducati. Изображения носят иллюстративный характер.",
+  // banners
+  b1k:"Тест-драйв",b1t:"Почувствуйте Ducati сами",b1p:"Приезжайте в салон в Tashkent City: подберём модель, расскажем про отличия и запишем на тест-драйв.",b1c:"Записаться на тест-драйв",
+  b2k:"Сезон 2027",b2t:"Любой Ducati под заказ",b2p:"Вся линейка 2027 модельного года с поставкой с завода, включая лимитированные серии Centenario.",b2c:"Смотреть модели под заказ",
+  b3k:"Ducati Apparel",b3t:"Экипировка со скидкой {n}%",b3p:"Шлемы, куртки, комбинезоны, перчатки и обувь Ducati в наличии в салоне.",b3c:"Смотреть экипировку",
+  b4k:"Ducati Uzbekistan",b4t:"Выбрали свой Ducati?",b4p:"Оставьте заявку: менеджер подтвердит наличие, цену и условия и свяжется удобным для вас способом.",
+  // why
+  wk:"Почему Ducati Uzbekistan",wt:"Всё для райдера в одном месте",
+  w:[["Официальный дилер","Официальный представитель Ducati в Узбекистане: мотоциклы с завода, оригинальные запчасти и экипировка."],["Наличие и заказ","Мотоциклы в салоне можно забрать сразу, а любую модель 2027 года привезём под заказ."],["Тест-драйв","Подберём модель под ваш опыт и стиль езды и дадим почувствовать её на дороге."],["Сервис","Обслуживание, оригинальные запчасти и аксессуары Ducati."]],
+  ig:"Мы в Instagram",igText:"Новые поступления, события и жизнь Ducati Uzbekistan",
+  // form
+  fTitle:"Оставить заявку",fSub:"Менеджер свяжется с вами, подтвердит наличие, цену и условия.",
+  fName:"Имя",fPhone:"Телефон",fType:"Что вас интересует",fItem:"Модель или товар",fItemPh:"Например, Panigale V2 S",
+  fHow:"Как с вами связаться",fHowTg:"Telegram",fHowCall:"Звонок",fComment:"Комментарий",fCommentPh:"Удобное время, вопросы, пожелания",
+  fConsent:"Я согласен(на) с <a href=\"#privacy\">политикой конфиденциальности</a> и <a href=\"#terms\">пользовательским соглашением</a>",
+  fSend:"Отправить заявку",fErrName:"Укажите имя",fErrPhone:"Укажите номер телефона полностью",fErrConsent:"Нужно согласие на обработку данных",
+  types:{buy:"Покупка мотоцикла в наличии",order:"Мотоцикл под заказ",test:"Тест-драйв",gear:"Экипировка",service:"Сервис",other:"Другое"},
+  okTitle:"Заявка готова",okTg:"Мы открыли Telegram с вашей заявкой. Нажмите «Отправить» в чате с менеджером, и мы скоро ответим.",okTg2:"Если Telegram не открылся, нажмите кнопку ниже.",okSent:"Спасибо! Заявка отправлена, менеджер скоро свяжется с вами.",okOpen:"Открыть Telegram",okClose:"Готово",
+  leadHead:"Заявка с сайта Ducati Uzbekistan",lName:"Имя",lPhone:"Телефон",lType:"Тип",lItem:"Интерес",lHow:"Связь",lComment:"Комментарий",
+  privacy:"Политика конфиденциальности",terms:"Пользовательское соглашение",company:"ИП ООО «TOSHTAN AUTO», ИНН 310614155",back:"Назад",
+  cur:"сум",vatIncl:"с НДС · под заказ",
+  gearOffL:"скидка"
+ },
+ uz:{
+  kicker:"Rasmiy Ducati dileri · Tashkent City",h1a:"Ducati",h1b:"Toshkentda",
+  sub:"Mavjud mototsikllarga {n}% gacha chegirma, 2027 yilgi istalgan model buyurtmaga va original ekipirovka.",
+  heroCta:"Ariza qoldirish",heroSee:"Mototsikllarni ko‘rish",
+  sBikes:"ta mototsikl mavjud",sOff:"stokka chegirma",sOrder:"ta model buyurtmaga",sGear:"ekipirovkaga chegirma",
+  navStock:"Mototsikllar",navOrder:"Buyurtmaga",navGear:"Ekipirovka",lead:"Ariza",
+  gText:"Salonda mavjud original Ducati ekipirovkasi. Hozir barcha ekipirovkaga {n}% chegirma.",
+  sizesAll:"Barcha o‘lchamlar",sizesL:"Mavjud o‘lchamlar",pickSize:"O‘lchamni tanlang",
+  askStock:"Mavjudligini bilish",leaveReq:"Ariza qoldirish",
+  fine:"Barcha narxlar so‘mda ko‘rsatilgan. Mototsikl narxlari QQSni o‘z ichiga oladi. Aksiya narxlari stok tugaguncha amal qiladi. Buyurtma narxlari 2027 model yili uchun va kurs bilan birga o‘zgarishi mumkin. Texnik ma’lumotlar Ducati ma’lumotlariga ko‘ra. Rasmlar illyustrativ xarakterga ega.",
+  b1k:"Test-drayv",b1t:"Ducati’ni o‘zingiz his qiling",b1p:"Tashkent City’dagi salonimizga keling: modelni tanlaymiz, farqlarini tushuntiramiz va test-drayvga yozamiz.",b1c:"Test-drayvga yozilish",
+  b2k:"2027 mavsumi",b2t:"Istalgan Ducati buyurtmaga",b2p:"2027 model yilidagi butun qator zavoddan yetkaziladi, jumladan Centenario limitlangan seriyalari.",b2c:"Buyurtma modellarini ko‘rish",
+  b3k:"Ducati Apparel",b3t:"Ekipirovkaga {n}% chegirma",b3p:"Ducati dubulg‘alari, kurtkalari, kombinezonlari, qo‘lqoplari va poyabzallari salonda mavjud.",b3c:"Ekipirovkani ko‘rish",
+  b4k:"Ducati Uzbekistan",b4t:"O‘z Ducati’ingizni tanladingizmi?",b4p:"Ariza qoldiring: menejer mavjudlik, narx va shartlarni tasdiqlaydi va siz uchun qulay usulda bog‘lanadi.",
+  wk:"Nega Ducati Uzbekistan",wt:"Chavandoz uchun hammasi bir joyda",
+  w:[["Rasmiy diler","O‘zbekistondagi rasmiy Ducati vakili: zavod mototsikllari, original ehtiyot qismlar va ekipirovka."],["Mavjud va buyurtma","Salondagi mototsikllarni darhol olib ketish mumkin, 2027 yilgi istalgan modelni esa buyurtma asosida olib kelamiz."],["Test-drayv","Tajribangiz va haydash uslubingizga mos modelni tanlaymiz va uni yo‘lda his qilishga imkon beramiz."],["Servis","Texnik xizmat, original Ducati ehtiyot qismlari va aksessuarlari."]],
+  ig:"Biz Instagramda",igText:"Yangi kelganlar, tadbirlar va Ducati Uzbekistan hayoti",
+  fTitle:"Ariza qoldirish",fSub:"Menejer siz bilan bog‘lanadi, mavjudlik, narx va shartlarni tasdiqlaydi.",
+  fName:"Ism",fPhone:"Telefon",fType:"Sizni nima qiziqtiradi",fItem:"Model yoki mahsulot",fItemPh:"Masalan, Panigale V2 S",
+  fHow:"Siz bilan qanday bog‘lanaylik",fHowTg:"Telegram",fHowCall:"Qo‘ng‘iroq",fComment:"Izoh",fCommentPh:"Qulay vaqt, savollar, istaklar",
+  fConsent:"<a href=\"#privacy\">Maxfiylik siyosati</a> va <a href=\"#terms\">foydalanuvchi kelishuvi</a>ga roziman",
+  fSend:"Arizani yuborish",fErrName:"Ismingizni kiriting",fErrPhone:"Telefon raqamini to‘liq kiriting",fErrConsent:"Ma’lumotlarga ishlov berishga rozilik kerak",
+  types:{buy:"Mavjud mototsiklni xarid qilish",order:"Buyurtma asosida mototsikl",test:"Test-drayv",gear:"Ekipirovka",service:"Servis",other:"Boshqa"},
+  okTitle:"Ariza tayyor",okTg:"Arizangiz bilan Telegramni ochdik. Menejer bilan chatda «Yuborish» tugmasini bosing, tez orada javob beramiz.",okTg2:"Agar Telegram ochilmagan bo‘lsa, quyidagi tugmani bosing.",okSent:"Rahmat! Ariza yuborildi, menejer tez orada siz bilan bog‘lanadi.",okOpen:"Telegramni ochish",okClose:"Tayyor",
+  leadHead:"Ducati Uzbekistan saytidan ariza",lName:"Ism",lPhone:"Telefon",lType:"Turi",lItem:"Qiziqish",lHow:"Bog‘lanish",lComment:"Izoh",
+  privacy:"Maxfiylik siyosati",terms:"Foydalanuvchi kelishuvi",company:"«TOSHTAN AUTO» MChJ XK, STIR 310614155",back:"Orqaga",
+  cur:"so‘m",vatIncl:"QQS bilan · buyurtmaga",
+  gearOffL:"chegirma"
+ },
+ en:{
+  kicker:"Official Ducati dealer · Tashkent City",h1a:"Ducati",h1b:"in Tashkent",
+  sub:"Motorcycles in stock at up to {n}% off, any 2027 model to order, and genuine Ducati apparel.",
+  heroCta:"Send a request",heroSee:"View motorcycles",
+  sBikes:"bikes in stock",sOff:"off stock bikes",sOrder:"models to order",sGear:"off apparel",
+  navStock:"Motorcycles",navOrder:"To order",navGear:"Apparel",lead:"Request",
+  gText:"Genuine Ducati apparel in stock at our showroom. All apparel is now {n}% off.",
+  sizesAll:"All sizes",sizesL:"Sizes in stock",pickSize:"Choose a size",
+  askStock:"Check availability",leaveReq:"Send a request",
+  fine:"All prices are in Uzbek sum. Motorcycle prices include VAT. Offer prices apply while stock lasts. Prices to order are for model year 2027 and may change with the exchange rate. Specifications according to Ducati. Images are for illustration purposes.",
+  b1k:"Test ride",b1t:"Feel the Ducati for yourself",b1p:"Visit our showroom in Tashkent City: we'll help you choose, explain the differences and book a test ride.",b1c:"Book a test ride",
+  b2k:"Season 2027",b2t:"Any Ducati, made to order",b2p:"The full 2027 range delivered from the factory, including the limited Centenario series.",b2c:"View models to order",
+  b3k:"Ducati Apparel",b3t:"Apparel {n}% off",b3p:"Ducati helmets, jackets, suits, gloves and footwear in stock at our showroom.",b3c:"View apparel",
+  b4k:"Ducati Uzbekistan",b4t:"Found your Ducati?",b4p:"Send a request: our manager will confirm availability, price and terms and contact you the way you prefer.",
+  wk:"Why Ducati Uzbekistan",wt:"Everything a rider needs, in one place",
+  w:[["Official dealer","The official Ducati representative in Uzbekistan: factory motorcycles, genuine parts and apparel."],["In stock & to order","Ride home a showroom bike today, or order any 2027 model from the factory."],["Test ride","We'll match a model to your experience and riding style and let you feel it on the road."],["Service","Maintenance, genuine Ducati parts and accessories."]],
+  ig:"Follow us on Instagram",igText:"New arrivals, events and life at Ducati Uzbekistan",
+  fTitle:"Send a request",fSub:"Our manager will contact you to confirm availability, price and terms.",
+  fName:"Name",fPhone:"Phone",fType:"What are you interested in",fItem:"Model or product",fItemPh:"e.g. Panigale V2 S",
+  fHow:"How should we contact you",fHowTg:"Telegram",fHowCall:"Phone call",fComment:"Comment",fCommentPh:"Convenient time, questions, wishes",
+  fConsent:"I agree to the <a href=\"#privacy\">Privacy Policy</a> and <a href=\"#terms\">User Agreement</a>",
+  fSend:"Send request",fErrName:"Please enter your name",fErrPhone:"Please enter your full phone number",fErrConsent:"Consent to data processing is required",
+  types:{buy:"Buy a motorcycle in stock",order:"Motorcycle to order",test:"Test ride",gear:"Apparel",service:"Service",other:"Other"},
+  okTitle:"Request ready",okTg:"We've opened Telegram with your request. Tap «Send» in the chat with our manager and we'll reply soon.",okTg2:"If Telegram didn't open, tap the button below.",okSent:"Thank you! Your request has been sent; our manager will contact you soon.",okOpen:"Open Telegram",okClose:"Done",
+  leadHead:"Request from the Ducati Uzbekistan website",lName:"Name",lPhone:"Phone",lType:"Type",lItem:"Interest",lHow:"Contact",lComment:"Comment",
+  privacy:"Privacy Policy",terms:"User Agreement",company:"TOSHTAN AUTO LLC, TIN 310614155",back:"Back",
+  cur:"UZS",vatIncl:"incl. VAT · to order",
+  gearOffL:"off"
+ }
+};
+for (const l in T2) Object.assign(T[l], T2[l]);
+
+
+let L = "ru", VIEW = "stock", SEG = "all", OSEG = "all", GSEG = "all", GSIZE = "all";
+const REV = new Set();
 const $ = s => document.querySelector(s);
 const t = k => T[L][k];
-const money = v => "$" + v.toLocaleString("en-US").replace(/,/g, " ");
+const fmt = v => Math.round(v).toLocaleString("en-US").replace(/,/g, " ");
+const money = v => fmt(v) + " " + t("cur");
+const moneyH = v => `${fmt(v)}<small class="cu">${t("cur")}</small>`;
 const off = b => b.price && b.oldPrice ? Math.round((1 - b.price / b.oldPrice) * 100) : 0;
+const goff = g => g.price && g.sale ? Math.round((1 - g.sale / g.price) * 100) : 0;
 const num = v => (L === "en" || typeof v === "string" ? String(v) : String(v).replace(".", ","));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tgLink = text => TG_URL + "?text=" + encodeURIComponent(text);
+const GEAR_OFF = () => { const c = {}; GEAR.forEach(g => { const v = goff(g); if (v) c[v] = (c[v]||0) + 1; }); return +Object.keys(c).sort((a,b) => c[b]-c[a])[0] || 0; };
 
-function visual(b, big){
+/* ---------- in stock ---------- */
+function visual(b){
   const st = b.status === "transit" ? "transit" : "";
   const badge = off(b) ? `<span class="off">−${off(b)}%</span>` : "";
   const media = b.img ? `<img src="${b.img}" alt="${esc(b.name)}" loading="lazy">`
@@ -1863,15 +2408,12 @@ function visual(b, big){
     <div class="badges"><span class="st ${st}"><i></i>${t(b.status)}</span>${badge}</div></div>`;
 }
 const specOrder = ["power","torque","displacement","weight","tank","seat"];
-function specList(b){ return specOrder.filter(k => b.specs[k] != null); }
-
-const tgLink = text => TG_URL + "?text=" + encodeURIComponent(text);
+const specList = b => specOrder.filter(k => b.specs[k] != null);
 function bikeLabel(b){
   const d = [];
   if (b.color) d.push(b.color[L]);
   if (b.year) d.push(b.year);
-  let s = b.name + (d.length ? " (" + d.join(", ") + ")" : "");
-  return s;
+  return b.name + (d.length ? " (" + d.join(", ") + ")" : "");
 }
 function metaLine(b, long){
   const parts = [];
@@ -1882,14 +2424,13 @@ function metaLine(b, long){
 }
 function card(b, i){
   const ks = specList(b).slice(0,3);
-  const col = metaLine(b, false);
   const price = b.price
-    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${money(b.price)}</span><span class="sv">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span></div>`
+    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span><span class="sv">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span></div>`
     : `<div><span class="req">${t("req")}</span></div>`;
-  return `<button class="card" style="--c:${b.hex};animation-delay:${i*60}ms" data-id="${b.id}">
+  return `<button class="card" style="--c:${b.hex};animation-delay:${Math.min(i,8)*60}ms" data-id="${b.id}">
     ${visual(b)}
     <div class="body">
-      <div class="meta">${col}</div>
+      <div class="meta">${metaLine(b,false)}</div>
       <h3>${esc(b.name)}</h3>
       ${b.edition ? `<div class="ed">${esc(b.edition[L])}</div>` : ""}
       <div class="mini">${ks.map(k => `<div><b>${num(b.specs[k])}</b><span>${t("u_"+k)}</span></div>`).join("")}</div>
@@ -1897,7 +2438,10 @@ function card(b, i){
       ${b.exhaustIncluded ? `<div class="note">${t("exhaust")}</div>` : ""}
     </div></button>`;
 }
-
+const inlineBanner = () => `<section class="banner l">
+  <picture><source media="(min-width:900px)" srcset="img/wide/xdiavel-red-sq.jpg"><img src="img/wide/xdiavel-red-tall.jpg" alt="" loading="lazy"></picture>
+  <div class="bx"><div><div class="kicker">${t("b1k")}</div><h2>${t("b1t")}</h2><p>${t("b1p")}</p>
+  <button class="btn red" data-lead="test">${ICON_AR}<span>${t("b1c")}</span></button></div></div></section>`;
 function renderStock(){
   const segs = ["all", ...new Set(STOCK.map(b => b.segment))];
   $("#chips").innerHTML = segs.map(s => {
@@ -1905,17 +2449,46 @@ function renderStock(){
     return `<button class="chip ${s===SEG?"on":""}" data-s="${s}">${t(s)}<span>${n}</span></button>`;
   }).join("");
   const list = STOCK.filter(b => SEG === "all" || b.segment === SEG);
-  $("#grid").innerHTML = list.map(card).join("");
+  const cut = window.innerWidth >= 1100 ? 3 : (window.innerWidth >= 700 ? 4 : 3);
+  $("#grid").innerHTML = list.map((b,i) => card(b,i) + (SEG === "all" && i === cut - 1 && list.length > cut ? inlineBanner() : "")).join("");
+}
+function openSheet(id){
+  const b = STOCK.find(x => x.id === id); if (!b) return;
+  const specs = specList(b).map(k => `<div><b>${num(b.specs[k])}<small>${t("u_"+k)}</small></b><span>${t(k)}</span></div>`).join("");
+  const price = b.price
+    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span></div><span class="save">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span>`
+    : `<div><span class="now" style="font-size:22px">${t("req")}</span></div>`;
+  const label = bikeLabel(b) + (b.price ? " — " + money(b.price) : "");
+  $("#sheetBody").innerHTML = `${visual(b)}
+    <div class="in">
+      <div class="meta" style="--c:${b.hex}">${metaLine(b, true)}</div>
+      <h2>${esc(b.name)}</h2>
+      ${b.edition?`<div class="ed">${esc(b.edition[L])}</div>`:""}
+      <p class="tl">${esc(b.tagline[L])}</p>
+      <div class="specs">${specs}</div>
+      ${b.highlights?`<div class="hl"><h5>${t("hl")}</h5><ul>${b.highlights[L].map(h=>`<li>${esc(h)}</li>`).join("")}</ul></div>`:""}
+      <div class="pbox" style="flex-direction:column;align-items:flex-start;gap:12px">${price}</div>
+      ${b.exhaustIncluded?`<div class="note">${t("exhaust")}</div>`:""}
+      <div class="ctas">
+        <button class="btn red" data-lead="buy" data-item="${esc(label)}">${ICON_AR}${t("leaveReq")}</button>
+        <div class="row">
+          <button class="btn ghostb" data-lead="test" data-item="${esc(bikeLabel(b))}">${t("test")}</button>
+          <a class="btn ghostb" href="${tgLink(t("msgBike").replace("{b}", bikeLabel(b)) + (b.price ? " " + t("priceL") + ": " + money(b.price) + "." : ""))}" target="_blank" rel="noopener">${ICON_TG}Telegram</a>
+        </div>
+        <a class="btn ghostb" href="${PHONE_HREF}">${ICON_PH}${t("call")} · ${PHONE}</a>
+      </div>
+    </div>`;
+  showSheet();
 }
 
-let OSEG = "all"; const REV = new Set();
+/* ---------- to order ---------- */
+function orderLabel(o){ return o.name + (o.trim ? " " + o.trim : "") + (o.color ? " (" + o.color + ")" : ""); }
 function orderCard(o, i){
   const media = o.img ? `<img src="${o.img}" alt="${esc(o.name)}" loading="lazy">`
     : `<span class="bar"></span><span class="ghost">${o.ghost}</span>`;
-  const label = o.name + (o.trim ? " " + o.trim : "") + (o.color ? " (" + o.color + ")" : "");
   const shown = REV.has(o.id);
   const right = shown
-    ? `<div class="shown">${money(o.price)}<small>${t("vatIncl")}</small></div><a class="obuy" href="${tgLink(t("msgOrd").replace("{b}", label).replace("{p}", money(o.price)))}" target="_blank" rel="noopener">${ICON_TG}${t("order")}</a>`
+    ? `<div class="shown">${moneyH(o.price)}<small>${t("vatIncl")}</small></div><button class="obuy" data-lead="order" data-item="${esc(orderLabel(o) + " — " + money(o.price))}">${ICON_AR}${t("order")}</button>`
     : `<button class="reveal" data-o="${o.id}">${t("showPrice")}</button>`;
   return `<div class="card ocard" style="--c:${o.hex};animation-delay:${Math.min(i,12)*40}ms">
     <div class="vis ${o.img?"has-img":""}" style="--c:${o.hex}">${media}</div>
@@ -1927,111 +2500,154 @@ function orderCard(o, i){
       <div class="note">${t("optNote")}</div>
     </div></div>`;
 }
+const FAM_ORDER = ["panigale","streetfighter","monster","multistrada","desertx","diavel","hypermotard","scrambler","offroad","centenario"];
 function renderOrder(){
-  const order = ["panigale","streetfighter","monster","multistrada","desertx","diavel","hypermotard","scrambler","offroad","centenario"];
-  const fams = ["all", ...order.filter(f => ORDER.some(o => o.fam === f))];
-  $("#ochips").style.display = ORDER.length ? "" : "none";
+  const fams = ["all", ...FAM_ORDER.filter(f => ORDER.some(o => o.fam === f))];
   $("#ochips").innerHTML = fams.map(f => {
     const n = f === "all" ? ORDER.length : ORDER.filter(o => o.fam === f).length;
     return `<button class="chip ${f===OSEG?"on":""}" data-os="${f}">${t("ofam")[f]}<span>${n}</span></button>`;
   }).join("");
-  if (!ORDER.length){
-    $("#orderList").innerHTML = `<div class="fam">${FAMILIES.map(f=>`<div><b>${f.toUpperCase()}</b><span>${t("soon")}</span></div>`).join("")}</div>`;
-    return;
-  }
   const list = ORDER.filter(o => OSEG === "all" || o.fam === OSEG)
-    .sort((a,b) => order.indexOf(a.fam) - order.indexOf(b.fam));
+    .sort((a,b) => FAM_ORDER.indexOf(a.fam) - FAM_ORDER.indexOf(b.fam));
   $("#orderList").innerHTML = `<div class="grid">${list.map(orderCard).join("")}</div>`;
 }
-let GSEG = "all";
-const sum = v => v.toLocaleString("en-US").replace(/,/g, "\u202F");
-const goff = g => g.price && g.sale ? Math.round((1 - g.sale / g.price) * 100) : 0;
+
+/* ---------- apparel ---------- */
+const SIZE_ORDER = ["XS","S","M","L","XL","XXL"];
+const sizeKey = s => /^\d+$/.test(s) ? [0, +s] : [1, SIZE_ORDER.indexOf(s)];
 function gearCard(g, i){
   const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}" loading="lazy">` : `<div class="noph">DUCATI</div>`;
   const price = g.sale
-    ? `<span class="was">${sum(g.price)}</span><span class="now">${sum(g.sale)}<small>${t("cur")}</small></span>`
+    ? `<span class="was">${fmt(g.price)}</span><span class="now">${fmt(g.sale)}<small>${t("cur")}</small></span>`
     : `<span class="req">${t("req")}</span>`;
   return `<button class="gcard" style="animation-delay:${Math.min(i,12)*40}ms" data-g="${g.id}">
     <div class="gimg">${img}${goff(g)?`<span class="off">−${goff(g)}%</span>`:""}</div>
     <div class="gb"><div class="gcat">${t("gcats")[g.cat]}</div><div class="gname">${esc(g.name)}</div>
-    <div class="gp">${price}</div></div></button>`;
+    <div class="gp">${price}</div>${g.sizes && g.sizes.length ? `<div class="gsizes">${g.sizes.join(" · ")}</div>` : ""}</div></button>`;
 }
 function renderGear(){
-  const has = GEAR.length > 0;
-  $("#gearCats").style.display = has ? "none" : "";
-  $("#gchips").style.display = has ? "" : "none";
-  if (!has){
-    $("#gearCats").innerHTML = t("cats").map(c=>`<div><b>${c[1].toUpperCase()}</b><span>${esc(c[0])}</span></div>`).join("");
-    return;
-  }
   const order = ["helmets","jackets","suits","pants","boots","gloves","mx"];
   const cats = ["all", ...order.filter(c => GEAR.some(g => g.cat === c))];
   $("#gchips").innerHTML = cats.map(c => {
     const n = c === "all" ? GEAR.length : GEAR.filter(g => g.cat === c).length;
     return `<button class="chip ${c===GSEG?"on":""}" data-gs="${c}">${t("gcats")[c]}<span>${n}</span></button>`;
   }).join("");
-  const list = GEAR.filter(g => GSEG === "all" || g.cat === GSEG)
+  const inCat = GEAR.filter(g => GSEG === "all" || g.cat === GSEG);
+  const sizes = [...new Set(inCat.flatMap(g => g.sizes || []))].sort((a,b) => { const x = sizeKey(a), y = sizeKey(b); return x[0]-y[0] || x[1]-y[1]; });
+  if (GSIZE !== "all" && !sizes.includes(GSIZE)) GSIZE = "all";
+  $("#schips").innerHTML = [`<button class="schip ${GSIZE==="all"?"on":""}" data-sz="all">${t("sizesAll")}</button>`, ...sizes.map(s => `<button class="schip ${s===GSIZE?"on":""}" data-sz="${s}">${s}</button>`)].join("");
+  const list = inCat.filter(g => GSIZE === "all" || (g.sizes || []).includes(GSIZE))
     .sort((a,b) => order.indexOf(a.cat) - order.indexOf(b.cat));
   $("#ggrid").innerHTML = list.map(gearCard).join("");
+  $("#gText").textContent = t("gText").replace("{n}", GEAR_OFF());
 }
-function openGear(id){
+let GPICK = null;
+function openGear(id, pick){
   const g = GEAR.find(x => x.id === id); if (!g) return;
+  GPICK = pick || (GSIZE !== "all" && (g.sizes||[]).includes(GSIZE) ? GSIZE : null);
   const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}">` : `<div class="noph">DUCATI</div>`;
   const price = g.sale
-    ? `<div><span class="was">${sum(g.price)} ${t("cur")}</span><span class="now">${sum(g.sale)}<small style="font-size:14px;margin-left:6px;font-family:'DS','Montserrat',sans-serif;font-weight:400;color:var(--fg)">${t("cur")}</small></span></div><span class="save">${t("save").replace("{v}", sum(g.price - g.sale) + " " + t("cur"))}</span>`
+    ? `<div><span class="was">${money(g.price)}</span><span class="now">${moneyH(g.sale)}</span></div><span class="save">${t("save").replace("{v}", money(g.price - g.sale))}</span>`
     : `<div><span class="now" style="font-size:22px">${t("req")}</span></div>`;
   const tags = g.tags.map(k => `<span>${t("gtags")[k]}</span>`).join("");
-  const msg = t("msgItem").replace("{b}", g.name + (g.size ? ", " + t("sizeL").toLowerCase() + " " + g.size : "")).replace("{a}", g.art)
-    + (g.sale ? " " + t("priceL") + ": " + sum(g.sale) + " " + t("cur") + "." : "");
+  const sizeTxt = GPICK ? ", " + t("sizeL").toLowerCase() + " " + GPICK : "";
+  const item = `${g.name}${sizeTxt} (${t("art").toLowerCase()} ${g.art})` + (g.sale ? " — " + money(g.sale) : "");
+  const msg = t("msgItem").replace("{b}", g.name + sizeTxt).replace("{a}", g.art) + (g.sale ? " " + t("priceL") + ": " + money(g.sale) + "." : "");
   $("#sheetBody").innerHTML = `<div class="gimg">${img}${goff(g)?`<span class="off">−${goff(g)}%</span>`:""}</div>
     <div class="in">
       <div class="meta">${t("gcats")[g.cat]} · ${t("art")} ${g.art}</div>
       <h2 style="font-size:clamp(24px,7vw,32px)">${esc(g.name)}</h2>
       ${tags ? `<div class="tags">${tags}</div>` : ""}
-      <p class="tl">${g.size ? `${t("sizeL")}: <b>${g.size}</b>` : t("sizesAsk")}</p>
+      ${g.sizes && g.sizes.length ? `<div class="slabel" style="margin-top:20px">${t("sizesL")}</div><div class="schips" style="flex-wrap:wrap">${g.sizes.map(s => `<button class="schip ${s===GPICK?"on":""}" data-pick="${s}" data-gid="${g.id}">${s}</button>`).join("")}</div>`
+        : `<p class="tl">${t("sizesAsk")}</p>`}
       <div class="pbox" style="margin-top:20px;flex-direction:column;align-items:flex-start;gap:12px">${price}</div>
       <div class="ctas">
-        <a class="btn red" href="${tgLink(msg)}" target="_blank" rel="noopener">${ICON_TG}${t("wantTg")}</a>
-        <a class="btn ghostb" href="${PHONE_HREF}">${ICON_PH}${t("call")}</a>
-      </div>
-      <div class="phone">${PHONE} · @ducatiuz_sales</div>
-    </div>`;
-  $("#sheet").classList.add("on"); $("#sheet").setAttribute("aria-hidden","false");
-  document.body.classList.add("lock"); $("#sheet .pn").scrollTop = 0;
-}
-
-function openSheet(id){
-  const b = STOCK.find(x => x.id === id); if (!b) return;
-  const specs = specList(b).map(k => `<div><b>${num(b.specs[k])}<small>${t("u_"+k)}</small></b><span>${t(k)}</span></div>`).join("");
-  const price = b.price
-    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${money(b.price)}</span></div><span class="save">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span>`
-    : `<div><span class="now" style="font-size:22px">${t("req")}</span></div>`;
-  const second = b.status === "transit" ? t("reserve") : t("test");
-  $("#sheetBody").innerHTML = `${visual(b,true)}
-    <div class="in">
-      <div class="meta" style="--c:${b.hex}">${metaLine(b, true)}</div>
-      <h2>${esc(b.name)}</h2>
-      ${b.edition?`<div class="ed">${esc(b.edition[L])}</div>`:""}
-      <p class="tl">${esc(b.tagline[L])}</p>
-      <div class="specs">${specs}</div>
-      ${b.highlights?`<div class="hl"><h5>${t("hl")}</h5><ul>${b.highlights[L].map(h=>`<li>${esc(h)}</li>`).join("")}</ul></div>`:""}
-      <div class="pbox">${price}</div>
-      ${b.exhaustIncluded?`<div class="note">${t("exhaust")}</div>`:""}
-      <div class="ctas">
-        <a class="btn red" href="${tgLink(t("msgBike").replace("{b}", bikeLabel(b)) + (b.price ? " " + t("priceL") + ": " + money(b.price) + "." : ""))}" target="_blank" rel="noopener">${ICON_TG}${t("wantTg")}</a>
+        <button class="btn red" data-lead="gear" data-item="${esc(item)}">${ICON_AR}${t("askStock")}</button>
         <div class="row">
+          <a class="btn ghostb" href="${tgLink(msg)}" target="_blank" rel="noopener">${ICON_TG}Telegram</a>
           <a class="btn ghostb" href="${PHONE_HREF}">${ICON_PH}${t("call")}</a>
-          <a class="btn ghostb" href="${tgLink(t(b.status === "transit" ? "msgRes" : "msgTestd").replace("{b}", bikeLabel(b)))}" target="_blank" rel="noopener">${second}</a>
         </div>
       </div>
-      <div class="phone">${PHONE} · @ducatiuz_sales</div>
     </div>`;
-  $("#sheet").classList.add("on"); $("#sheet").setAttribute("aria-hidden","false");
-  document.body.classList.add("lock");
-  $("#sheet .pn").scrollTop = 0;
+  showSheet(pick ? $("#sheet .pn").scrollTop : 0);
 }
-function closeSheet(){ $("#sheet").classList.remove("on"); $("#sheet").setAttribute("aria-hidden","true"); document.body.classList.remove("lock"); }
 
+/* ---------- sheets ---------- */
+function showSheet(keepScroll){
+  $("#sheet").classList.add("on"); $("#sheet").setAttribute("aria-hidden","false");
+  document.body.classList.add("lock"); $("#sheet .pn").scrollTop = keepScroll || 0;
+}
+function closeSheet(){ $("#sheet").classList.remove("on"); $("#sheet").setAttribute("aria-hidden","true"); if (!$("#lead").classList.contains("on")) document.body.classList.remove("lock"); }
+
+/* ---------- lead form ---------- */
+const TYPES = ["buy","order","test","gear","service","other"];
+function openLead(type, item){
+  const f = $("#lform");
+  $("#lok").hidden = true; f.hidden = false;
+  $("#ftype").innerHTML = TYPES.map(k => `<option value="${k}">${t("types")[k]}</option>`).join("");
+  $("#ftype").value = TYPES.includes(type) ? type : "other";
+  $("#fitem").value = item || "";
+  f.querySelectorAll(".bad").forEach(x => x.classList.remove("bad"));
+  $("#lead").classList.add("on"); $("#lead").setAttribute("aria-hidden","false");
+  document.body.classList.add("lock");
+  $("#lead .pn").scrollTop = 0;
+  setTimeout(() => { try{ f.elements.namedItem("name").focus({preventScroll:true}); }catch(_){} }, 350);
+}
+function closeLead(){ $("#lead").classList.remove("on"); $("#lead").setAttribute("aria-hidden","true"); if (!$("#sheet").classList.contains("on")) document.body.classList.remove("lock"); }
+function phoneDigits(v){ return v.replace(/\D/g, ""); }
+function formatPhone(v){
+  let d = phoneDigits(v); if (d.startsWith("998")) d = d.slice(3); d = d.slice(0, 9);
+  const p = [d.slice(0,2), d.slice(2,5), d.slice(5,7), d.slice(7,9)].filter(Boolean);
+  return "+998 " + p.join(" ");
+}
+function leadText(d){
+  const lines = [t("leadHead"), "",
+    `${t("lName")}: ${d.name}`, `${t("lPhone")}: ${d.phone}`, `${t("lType")}: ${t("types")[d.type]}`];
+  if (d.item) lines.push(`${t("lItem")}: ${d.item}`);
+  lines.push(`${t("lHow")}: ${d.how === "call" ? t("fHowCall") : t("fHowTg")}`);
+  if (d.comment) lines.push(`${t("lComment")}: ${d.comment}`);
+  return lines.join("\n");
+}
+function openTg(url){
+  if (TGA){ try{ TGA.openTelegramLink(url); return; }catch(_){} }
+  try{ window.open(url, "_blank", "noopener"); }catch(_){}
+}
+async function submitLead(e){
+  e.preventDefault();
+  const f = $("#lform"); let ok = true;
+  const E = f.elements; const name = E.namedItem("name").value.trim(), phone = E.namedItem("phone").value.trim();
+  $("#f-name").classList.toggle("bad", name.length < 2); if (name.length < 2) ok = false;
+  const pd = phoneDigits(phone); const pOk = pd.length === 12 && pd.startsWith("998");
+  $("#f-phone").classList.toggle("bad", !pOk); if (!pOk) ok = false;
+  $("#f-cons").classList.toggle("bad", !E.namedItem("consent").checked); if (!E.namedItem("consent").checked) ok = false;
+  if (!ok) return;
+  const d = { name, phone, type: E.namedItem("type").value, item: E.namedItem("item").value.trim(), how: E.namedItem("how").value, comment: E.namedItem("comment").value.trim(), lang: L, page: location.href, ts: new Date().toISOString() };
+  const text = leadText(d);
+  let sent = false;
+  if (LEAD_ENDPOINT){
+    try{ await fetch(LEAD_ENDPOINT, { method: "POST", mode: "no-cors", headers: {"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify({...d, text}) }); sent = true; }catch(_){ sent = false; }
+  }
+  const url = tgLink(text);
+  if (!sent) openTg(url);
+  f.hidden = true;
+  $("#lok").hidden = false;
+  $("#lok").innerHTML = `<div class="tick"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M4 12l5 5L20 6"/></svg></div>
+    <h2>${t("okTitle")}</h2>
+    <p class="fs">${sent ? t("okSent") : t("okTg") + " " + t("okTg2")}</p>
+    ${sent ? "" : `<a class="btn red" href="${url}" target="_blank" rel="noopener" style="width:100%">${ICON_TG}${t("okOpen")}</a>`}
+    <button class="btn ghostb" data-lclose style="width:100%;margin-top:10px">${t("okClose")}</button>`;
+  if (sent){ f.reset(); E.namedItem("phone").value = "+998 "; }
+}
+
+/* ---------- legal ---------- */
+function showLegal(kind){
+  $("#legalBody").innerHTML = LEGAL[kind][L];
+  $("#legal").classList.add("on"); $("#legal").setAttribute("aria-hidden","false");
+  $("#legal").scrollTop = 0; document.body.classList.add("lock");
+}
+function hideLegal(){ $("#legal").classList.remove("on"); $("#legal").setAttribute("aria-hidden","true"); if (!$("#lead").classList.contains("on") && !$("#sheet").classList.contains("on")) document.body.classList.remove("lock"); }
+
+/* ---------- language, routing ---------- */
 function applyLang(){
   document.documentElement.lang = L;
   document.querySelectorAll("[data-t]").forEach(el => { const v = t(el.dataset.t); if (typeof v === "string") el.textContent = v; });
@@ -2040,33 +2656,55 @@ function applyLang(){
   $("#sub").textContent = t("sub").replace("{n}", max);
   $("#sMax").textContent = "−" + max + "%";
   $("#sCount").textContent = STOCK.length;
+  $("#sOrd").textContent = ORDER.length;
+  $("#sGear").textContent = "−" + GEAR_OFF() + "%";
   $("#tCount").textContent = STOCK.length;
   $("#gCount").textContent = GEAR.length || "";
   $("#oCount").textContent = ORDER.length || "";
-  document.title = "Ducati Uzbekistan — " + t("tStock");
+  document.querySelectorAll('[data-t="b3t"]').forEach(el => el.textContent = t("b3t").replace("{n}", GEAR_OFF()));
+  $("#consText").innerHTML = t("fConsent");
+  $("#wgrid").innerHTML = t("w").map((w,i) => `<div><b>0${i+1}</b><h4>${esc(w[0])}</h4><p>${esc(w[1])}</p></div>`).join("");
+  document.title = "Ducati Uzbekistan — " + t("navStock") + " · " + t("navOrder") + " · " + t("navGear");
   renderStock(); renderOrder(); renderGear();
-  $("#lnkOrder").href = tgLink(t("msgOrder"));
-  $("#lnkGear").href = tgLink(t("msgGear"));
+  if ($("#legal").classList.contains("on")) showLegal(location.hash.slice(1));
+  if ($("#lead").classList.contains("on") && !$("#lform").hidden){ const v = $("#ftype").value; $("#ftype").innerHTML = TYPES.map(k => `<option value="${k}">${t("types")[k]}</option>`).join(""); $("#ftype").value = v; }
 }
-function route(){
-  const h = (location.hash || "#stock").slice(1);
-  VIEW = ["stock","order","gear"].includes(h) ? h : "stock";
+function route(scroll){
+  const h = (location.hash || "").slice(1);
+  if (h === "privacy" || h === "terms"){ showLegal(h); return; }
+  hideLegal();
+  if (["stock","order","gear"].includes(h)){
+    VIEW = h;
+    if (scroll) window.scrollTo({top: $("#tabs").offsetTop - 59, behavior: "smooth"});
+  }
   document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === "v-" + VIEW));
-  document.querySelectorAll(".tab").forEach(a => a.classList.toggle("on", a.dataset.v === VIEW));
+  document.querySelectorAll(".tab,.nav a").forEach(a => a.classList.toggle("on", a.dataset.v === VIEW));
 }
 
 document.addEventListener("click", e => {
+  const ld = e.target.closest("[data-lead]"); if (ld){ e.preventDefault(); openLead(ld.dataset.lead, ld.dataset.item || ""); return; }
+  if (e.target.closest("[data-lclose]")){ closeLead(); return; }
   const l = e.target.closest("#lang button"); if (l){ L = l.dataset.l; try{localStorage.setItem("dl",L)}catch(_){} applyLang(); return; }
   const c = e.target.closest(".chip[data-s]"); if (c){ SEG = c.dataset.s; renderStock(); return; }
   const os = e.target.closest(".chip[data-os]"); if (os){ OSEG = os.dataset.os; renderOrder(); return; }
-  const r = e.target.closest(".reveal[data-o]"); if (r){ REV.add(r.dataset.o); const o = ORDER.find(x => x.id === r.dataset.o); const card = r.closest(".ocard"); card.outerHTML = orderCard(o, 0); return; }
+  const r = e.target.closest(".reveal[data-o]"); if (r){ REV.add(r.dataset.o); const o = ORDER.find(x => x.id === r.dataset.o); r.closest(".ocard").outerHTML = orderCard(o, 0); return; }
   const k = e.target.closest(".card[data-id]"); if (k){ openSheet(k.dataset.id); return; }
   const gs = e.target.closest(".chip[data-gs]"); if (gs){ GSEG = gs.dataset.gs; renderGear(); return; }
+  const sz = e.target.closest(".schip[data-sz]"); if (sz){ GSIZE = sz.dataset.sz; renderGear(); return; }
+  const pk = e.target.closest(".schip[data-pick]"); if (pk){ openGear(pk.dataset.gid, pk.dataset.pick === GPICK ? null : pk.dataset.pick); return; }
   const gc = e.target.closest(".gcard[data-g]"); if (gc){ openGear(gc.dataset.g); return; }
-  if (e.target.closest("[data-close]")) closeSheet();
+  if (e.target.closest("[data-close]")){ closeSheet(); return; }
+  const lb = e.target.closest("#lback"); if (lb){ e.preventDefault(); if (history.length > 1) history.back(); else { location.hash = VIEW; } return; }
 });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeSheet(); });
-window.addEventListener("hashchange", () => { route(); window.scrollTo({top: document.querySelector(".tabs").offsetTop - 60, behavior:"smooth"}); });
+$("#lform").addEventListener("submit", submitLead);
+$("#lform").elements.namedItem("phone").addEventListener("input", e => { const el = e.target; el.value = formatPhone(el.value); });
+$("#lform").elements.namedItem("phone").addEventListener("focus", e => { const el = e.target; if (!el.value) el.value = "+998 "; setTimeout(() => { try{ el.setSelectionRange(el.value.length, el.value.length); }catch(_){} }, 0); });
+document.addEventListener("keydown", e => { if (e.key === "Escape"){ if ($("#lead").classList.contains("on")) closeLead(); else if ($("#legal").classList.contains("on")) history.back(); else closeSheet(); } });
+window.addEventListener("hashchange", () => route(true));
+let rsz; window.addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(renderStock, 250); });
+// sticky CTA after hero
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(en => { const show = !en.isIntersecting; $("#mbar").classList.toggle("on", show); $("#fab").classList.toggle("on", show); }), {threshold: 0}) : null;
+if (io) io.observe($(".hero2 .hctas")); else { $("#mbar").classList.add("on"); $("#fab").classList.add("on"); }
 
 // Telegram Mini App
 const TGA = window.Telegram && Telegram.WebApp && Telegram.WebApp.initData !== undefined && Telegram.WebApp.platform !== "unknown" ? Telegram.WebApp : null;
@@ -2081,8 +2719,9 @@ if (TGA){
   let saved = null; try{ saved = localStorage.getItem("dl"); }catch(_){}
   const nav = (navigator.language||"ru").slice(0,2);
   L = saved || (nav === "uz" ? "uz" : nav === "en" ? "en" : "ru");
-  applyLang(); route();
+  applyLang(); route(false);
 })();
+
 </script>
 </body>
 </html>

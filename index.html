@@ -248,6 +248,11 @@ footer .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
 body.lock{overflow:hidden}
 
 /* ================= v2 additions ================= */
+.vis.cut img{object-fit:contain;padding:7% 6% 5%;filter:drop-shadow(0 18px 18px rgba(0,0,0,.55))}
+.vis.cut .ghost{opacity:.7}
+.sheet .vis.cut{aspect-ratio:16/10}
+.st.demo i{background:#F2B705;box-shadow:0 0 0 3px rgba(242,183,5,.18)}
+.pr .ask{color:#fff;border-bottom:2px solid var(--red);padding-bottom:3px}
 .cu{font-family:'DS','Montserrat',sans-serif;font-weight:400;font-size:.48em;color:var(--fg);margin-left:6px;letter-spacing:0}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -525,7 +530,7 @@ footer .fine{display:grid;gap:10px}
     <div>
       <h4 data-t="fContact"></h4>
       <a class="l" href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener">Telegram · @ducatiuz_sales</a>
-      <a class="l" href="tel:+998773430403">+998 77 343 04 03</a>
+      <a class="l" href="tel:+998781200404">+998 78 120 04 04</a>
       <a class="l" href="https://www.instagram.com/ducatiuz" target="_blank" rel="noopener">Instagram · @ducatiuz</a>
       <button class="btn red" style="margin-top:16px" data-lead="other"><span data-t="leaveReq"></span></button>
     </div>
@@ -546,7 +551,7 @@ footer .fine{display:grid;gap:10px}
 <div class="mbar" id="mbar">
   <button class="r" data-lead="other"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="lead"></span></button>
   <a href="https://t.me/ducatiuz_sales" target="_blank" rel="noopener" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5z"/></svg></a>
-  <a href="tel:+998773430403" aria-label="Call"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></a>
+  <a href="tel:+998781200404" aria-label="Call"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></a>
 </div>
 <button class="fab" id="fab" data-lead="other"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span data-t="leaveReq"></span></button>
 
@@ -734,6 +739,57 @@ const STOCK = [
       uz: ["Motokross tarixidagi desmodromik GTMli birinchi 4 taktli dvigatel", "Alyuminiy rama va Brembo tormozlari", "MXGP debyutida ikkitadan ikkita holeshot"],
       en: ["The first four-stroke with desmodromic timing in motocross history", "Aluminium frame and Brembo brakes", "Two holeshots out of two on its MXGP debut"]
     }
+  },
+  {
+    id: "multistrada-v4s-demo", family: "MULTISTRADA", name: "Multistrada V4 S", year: null,
+    segment: "adventure", status: "showroom", demo: { km: 4118 },
+    color: null, hex: "#CC0000",
+    price: null, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/24z719U8U2MXuHs6MyzRH5/2e4be4fa3bda51f7b76ae0e951352ec9/Multistrada-V4-S-Red-MY25-360_0017_it-15.png?w=900&fm=webp&q=82", cut: true,
+    specs: { power: 170, torque: 124, displacement: 1158, tank: 22, seat: "840–860" },
+    tagline: {
+      ru: "Эталонный турэндуро Ducati: мотор V4 Granturismo на 170 л.с. и полуактивная подвеска Skyhook. Демо-мотоцикл из нашего парка, готов к дальним дорогам.",
+      uz: "Ducati’ning namunaviy turenduro mototsikli: 170 o.k. V4 Granturismo va Skyhook yarim faol osmasi. Bizning parkimizdagi demo-mototsikl, uzoq yo‘llarga tayyor.",
+      en: "Ducati's benchmark adventure tourer: a 170 hp V4 Granturismo and Skyhook semi-active suspension. A demo bike from our fleet, ready for the long road."
+    },
+    highlights: {
+      ru: ["Мотор V4 Granturismo, 170 л.с.", "Полуактивная подвеска Skyhook", "Проверка клапанов только каждые 60 000 км"],
+      uz: ["V4 Granturismo dvigateli, 170 o.k.", "Skyhook yarim faol osmasi", "Klapanlarni tekshirish faqat har 60 000 km da"],
+      en: ["V4 Granturismo engine, 170 hp", "Skyhook semi-active suspension", "Valve checks only every 60,000 km"]
+    }
+  },
+  {
+    id: "streetfighter-v4s-demo", family: "STREETFIGHTER", name: "Streetfighter V4 S", year: 2024,
+    segment: "naked", status: "showroom", demo: { km: 1058 },
+    color: null, hex: "#CC0000",
+    price: null, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/5yWBCU5HcpYVmAJZizS8Ai/5a99d2408397d7e0e4a7fa2cf02f812c/Streetfighter-V4-S-MY25-Model-Blocks-630x390.png?fm=webp&q=85", cut: true,
+    specs: { power: 208, torque: 123, displacement: 1103, tank: 16, seat: 845 },
+    tagline: {
+      ru: "Самый дерзкий нейкед Ducati: 208 л.с. от Desmosedici Stradale, крылья-бипланы и электронная подвеска Öhlins. Пробег всего 1 058 км.",
+      uz: "Ducati’ning eng shiddatli neykedi: Desmosedici Stradale’dan 208 o.k., biplan qanotlar va Öhlins elektron osmasi. Yurgan masofasi atigi 1 058 km.",
+      en: "Ducati's boldest naked: 208 hp from the Desmosedici Stradale, biplane wings and Öhlins electronic suspension. Just 1,058 km on the clock."
+    },
+    highlights: {
+      ru: ["Мотор Desmosedici Stradale V4, 208 л.с.", "Электронная подвеска Öhlins", "Аэродинамические крылья-бипланы", "Кованые диски Marchesini"],
+      uz: ["Desmosedici Stradale V4 dvigateli, 208 o.k.", "Öhlins elektron osmasi", "Aerodinamik biplan qanotlar", "Marchesini zarb qilingan disklari"],
+      en: ["Desmosedici Stradale V4 engine, 208 hp", "Öhlins electronic suspension", "Aerodynamic biplane wings", "Marchesini forged wheels"]
+    }
+  },
+  {
+    id: "xdiavel-v4-black-demo", family: "XDIAVEL", name: "XDiavel V4", year: null,
+    segment: "cruiser", status: "showroom", demo: { km: 263 },
+    color: { ru: "Black Lava", uz: "Black Lava", en: "Black Lava" }, hex: "#2B2B2B",
+    price: null, oldPrice: null, img: "img/xdiavel-v4-black.jpg",
+    specs: { power: 168, torque: 126, displacement: 1158, weight: 229, tank: 20, seat: 770 },
+    tagline: {
+      ru: "Спорт-круизер с сердцем MotoGP в цвете Black Lava, практически новый: пробег всего 263 км. 168 л.с. и разгон до 100 км/ч меньше чем за 3 секунды.",
+      uz: "Black Lava rangidagi MotoGP yurakli sport-kruizer, deyarli yangi: yurgan masofasi atigi 263 km. 168 o.k. va 100 km/soatgacha 3 soniyadan kam.",
+      en: "The MotoGP-hearted sport cruiser in Black Lava, practically new with just 263 km. 168 hp and 0–100 km/h in under 3 seconds."
+    },
+    highlights: {
+      ru: ["Пробег всего 263 км", "0–100 км/ч менее чем за 3 секунды", "Задняя шина 240 мм", "Цветной TFT-дисплей 6,9″"],
+      uz: ["Yurgan masofasi atigi 263 km", "0–100 km/soat 3 soniyadan kam", "240 mm orqa shina", "6,9″ rangli TFT displey"],
+      en: ["Only 263 km on the clock", "0–100 km/h in under 3 seconds", "240 mm rear tyre", "6.9″ colour TFT display"]
+    }
   }
 ];
 
@@ -748,7 +804,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 317000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6zB3XOXldygMjvVP3glHDS/783d68ec9345e3defd713597559f63e5/2026-04-10_Multistrada-V2-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o5",
@@ -759,7 +816,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 354000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/2wDAbLHgYKi6VDcKSPRKCF/81d194f2faf6db2f4afdb39c4a8aaf7f/2026-04-10_Multistrada-V2-S-Rd-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o6",
@@ -770,7 +828,8 @@ const ORDER = [
   "trim": null,
   "color": "Sport Livery",
   "price": 361000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/62C0bqY3oyZHzHuhUH66OO/982a81cfebdd616bb963382f758c2b34/2026-10-30_Multistrada-V2S-SL-MY27-360_0017_it-17.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o7",
@@ -781,7 +840,8 @@ const ORDER = [
   "trim": "Travel",
   "color": "Ducati Red",
   "price": 369000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/62bfRq4tC8t72Tcmf3TZRy/34f0128a20c8f1b526a30e624200b8b8/Multistrada-V2-S-Travel-360_0017_it-18.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o8",
@@ -792,7 +852,8 @@ const ORDER = [
   "trim": "Travel",
   "color": "Sport Livery",
   "price": 376000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/M0A1cbhy0VYOQVsMnKdkQ/5d68524d7327337021ab0888ae26168f/2026-10-30_Multistrada-V2S-SL-Travel-MY27-360_0016_it-17.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o9",
@@ -803,7 +864,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 380000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1aFfMZ9EmsVEC9hdPZEOPA/327f46261ed13acc84564b6a72df2952/Multistrada-V4-MY25-360_17_it-15.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o10",
@@ -814,7 +876,8 @@ const ORDER = [
   "trim": "Essential",
   "color": "Ducati Red",
   "price": 435000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/24z719U8U2MXuHs6MyzRH5/2e4be4fa3bda51f7b76ae0e951352ec9/Multistrada-V4-S-Red-MY25-360_0017_it-15.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o11",
@@ -825,7 +888,8 @@ const ORDER = [
   "trim": "Radar",
   "color": "Red",
   "price": 503000000,
-  "img": "img/multistrada-v4-rally.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6xgJEjCNf5tJaDRYbj8XUP/265228b8f61ffc577cb7c341f31b3bb6/2025-10-06_Multistrada-V4-Rally-Red-MY26-360_0017_it16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o12",
@@ -836,7 +900,8 @@ const ORDER = [
   "trim": null,
   "color": "RS Livery",
   "price": 680000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/4UiMd8XsnDmESGqTbhDdXP/eaaf051b802da3b9acd0c9eb57273ec2/2025-09-08_Multistrada-V4-RS-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o13",
@@ -869,7 +934,8 @@ const ORDER = [
   "trim": null,
   "color": "Grand Tour Livery",
   "price": 490000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5OtbhSWQgczWfXsheoS1Td/b83b7cd860376fc445ee9311eb1cc957/2026-09-29_Multistrada-V4-GT-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o16",
@@ -880,7 +946,8 @@ const ORDER = [
   "trim": null,
   "color": "Pikes Peak Livery",
   "price": 543000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3NlfYxZ4G6L0Qvgm4ovpSg/71c7e270aa29ad2d900faf2fd8239979/2026-09-23_Multistrada-V4-Pikes-Peak-DFM-Rd-MY27-360_0017_image_3.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o17",
@@ -891,7 +958,8 @@ const ORDER = [
   "trim": null,
   "color": "Matt Star White Silk",
   "price": 337000000,
-  "img": "img/desertx.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1IIHGdYpJRTmH3OWHqTG8A/f0c07cf17c4266138b8b24578835fdd3/2026-02-20_DesertX-V2-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o18",
@@ -902,7 +970,8 @@ const ORDER = [
   "trim": null,
   "color": "Livery",
   "price": 383000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/40ZMOFApNspWkkFlGDpVDD/472418eca9605ef29ff48f48ae3e8514/2026-10-30_DesertX-Rally-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o19",
@@ -913,7 +982,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 291000000,
-  "img": "img/hypermotard-v2.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/162y7G0q7eqiCIICqBL7kp/c2f333ba20950525763ef6a301b195e2/2025-11-21_Hypermotard-V2-MY26-360_0000_it-19.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o20",
@@ -924,7 +994,8 @@ const ORDER = [
   "trim": null,
   "color": "RVE Livery",
   "price": 306000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/46r40Np6W2fh6bn77hkZ08/03e63b10c0834b8b1c15f81ce3113d3b/2026-10-30_Hypermotard-V2-RVE-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o21",
@@ -935,7 +1006,8 @@ const ORDER = [
   "trim": null,
   "color": "SP Livery",
   "price": 372000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1BK1DMi6KMbMvpzfI4MIIQ/e63f87d9125395f998101a20b3e9bc72/2025-11-21_Hypermotard-V2-SP-MY26-360_0000_it-19.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o22",
@@ -946,7 +1018,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 260000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5Wa6DDwatFcdJZke0aPUQA/7c0dbdfc03ee28d01883632030d79fd6/Hypermotard-698-Mono-360_00.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o23",
@@ -957,7 +1030,8 @@ const ORDER = [
   "trim": null,
   "color": "Thrilling Black",
   "price": 267000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/2lHPBiBvlKNZY0DkjjrIn2/0bdade289a2a0935947e01a00835a552/2026-05-11_Hypermotard-698-Mono-bk-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o24",
@@ -968,7 +1042,8 @@ const ORDER = [
   "trim": null,
   "color": "Graffiti Livery",
   "price": 280000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/2fq6l551352ZeWxgCqIqEY/519209694da4e416e9a3e99784ebc7f3/Hypermotard-698-Mono-RVE-360_00.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o25",
@@ -979,7 +1054,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 289000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/4JTGa3MPZq2XcMygrqLxc4/1d0b9b27f5113b4918aaf1ce26d870f3/Streetfighter-V2-MY25-360_0017_it-18.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o26",
@@ -990,7 +1066,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 319000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1GuyNe7LEfflBlrB50Pe88/25b1c5805d43e64e066b574ac64db618/Streetfighter-V2-S-MY25-360_0017_it-18.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o27",
@@ -1001,7 +1078,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Yellow",
   "price": 324000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/M5LJWllHQy3sKhTY9usLS/db0ccc828388de22f93209d0d533a8c9/2025-11-11_Streetfighter-V2-S-Yellow-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o28",
@@ -1012,7 +1090,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 446000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/qvyTSHtIk2RciYmQQ0FDs/eee01b522adff2b54fb28fcca2c6e80a/Streetfighter-V4-MY25-360_0017_it-17.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o29",
@@ -1023,7 +1102,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 517000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5yWBCU5HcpYVmAJZizS8Ai/5a99d2408397d7e0e4a7fa2cf02f812c/Streetfighter-V4-S-MY25-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o30",
@@ -1034,7 +1114,8 @@ const ORDER = [
   "trim": null,
   "color": "SP Livery",
   "price": 650000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1qAY9AJw5l5fBKPqhZR4QR/7179ca057fa05f624cb3a149978f01e5/2026-10-30_Streetfighter-V4-SP-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o31",
@@ -1045,7 +1126,8 @@ const ORDER = [
   "trim": null,
   "color": "Corse Livery",
   "price": 549000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6npwaD9t0IYluAAoZSHGzy/f4c6b0380344898d6e2fb5046f3e662e/2025-11-12_Streetfighter-V4-S-Corse-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o32",
@@ -1056,7 +1138,8 @@ const ORDER = [
   "trim": null,
   "color": "Dark Stealth",
   "price": 227000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5ymK6PYuVs495I8tHCv6Qc/1559d89e8ab2b94c70b5634109b4e974/2026-10-28_Monster-Dark-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o33",
@@ -1100,7 +1183,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 249000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/oxkHe2YHShvnOCdWXbGTw/2b52b8ed75fd174dd0af77f6f0b42512/2025-10-20_Monster-Plus-Rd-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o37",
@@ -1133,7 +1217,8 @@ const ORDER = [
   "trim": null,
   "color": "Dark Stealth",
   "price": 203000000,
-  "img": "img/scrambler-black.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1qOjUkM46hyuN0bIAnaWwl/df45d647ecdfa9f160907cc9f1eb6b53/Scrambler-Dark-MY25-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o40",
@@ -1188,7 +1273,8 @@ const ORDER = [
   "trim": null,
   "color": "Emerald Green",
   "price": 234000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3XAbR1F3TOqRsmTRqJHCoM/709dcddbb12c57385bacb433a18c917d/2025-09-29_Scrambler-Nightshift-EG-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o45",
@@ -1199,7 +1285,8 @@ const ORDER = [
   "trim": null,
   "color": "Storm Green/Dark Gold",
   "price": 234000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6K9SwxxmHqv86FLGroJWXy/0d0f4deff91ddb5fd187a2b73b8b672e/2026-10-30_Scrambler-FT-MB-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o46",
@@ -1210,7 +1297,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 519000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/63ZiX52mfXEvUkUoOubVdX/e805d98e71bf195a5657459f5518e2bd/2025-09-22_Panigale-V4-MY25-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o47",
@@ -1221,7 +1309,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 643000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6h6yu6NsFmmGyOGbMHAwwZ/bc5afaf42beaab47888e48040f8e0a65/2026-10-14_Panigale-V4-S-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o48",
@@ -1232,7 +1321,8 @@ const ORDER = [
   "trim": null,
   "color": "Livery",
   "price": 669000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3pZpKQDawJzVq6NL1mJdce/f239b128af3abbb607f80b3f97ce451d/2025-11-12_Panigale-V4-S-Corse-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o49",
@@ -1243,7 +1333,8 @@ const ORDER = [
   "trim": null,
   "color": "Winter Test Livery",
   "price": 761000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/72EmTNIYZsEDLC83yz78N1/b0a16b2789b6bec6221e930ee378811e/2026-10-14_Panigale-V4-SP-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o50",
@@ -1254,7 +1345,8 @@ const ORDER = [
   "trim": null,
   "color": "R Livery",
   "price": 952000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/2jHxDIZFCef9gEaxe4gwX8/c431b65f334400dc9b0b1133fb848a49/2025-09-19_Panigale-V4-R-MY25-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o51",
@@ -1276,7 +1368,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 311000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5S5M8mRNt2rRVeIizXwuUA/8b67faadc1a767de937374d27d7a592e/2025-07-31_Panigale-V2-MY25-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o53",
@@ -1287,7 +1380,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 341000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3nadVc7TmqbxasSmWA2nJS/adf8722c25916dacb4d73e922e48c11d/2025-07-31_Panigale-V2-S-MY25-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o54",
@@ -1298,7 +1392,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Yellow",
   "price": 345000000,
-  "img": "img/panigale-v2s.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5ou2gFAio93omVjEhCDc8e/cdc229b9225af7ba76831f6ae5216199/2025-11-11_Panigale-V2-S-Yellow-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o55",
@@ -1320,7 +1415,8 @@ const ORDER = [
   "trim": null,
   "color": "Mark Celebrative Livery",
   "price": 385000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3c59lU3JyjalMuZvMppmOF/6761babe91a8fb4d54b0f2467487deb6/2025-11-03_Panigale-V2-MM-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o57",
@@ -1342,7 +1438,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 490000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1I5bWMuSVfI0AaJyuRvt4D/1615d73332cf008fbd6382aa19959378/Diavel-V4-Rd-360_0017_it-17.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o59",
@@ -1353,7 +1450,8 @@ const ORDER = [
   "trim": null,
   "color": "Black Roadster Livery",
   "price": 495000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5dfvnhaTk7gOiWweAy135l/23e0909b61fa5fce28e26bdf58ccfd99/Diavel-V4-DSY-360_0017_it-18.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o60",
@@ -1386,7 +1484,8 @@ const ORDER = [
   "trim": null,
   "color": "RS Livery",
   "price": 665000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5bcGyzlePfSFCbOpoTaSSr/61be5c7f550f40d6a34cfa04eb5dce9c/2025-09-08-Diavel-V4-RS-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o63",
@@ -1397,7 +1496,8 @@ const ORDER = [
   "trim": null,
   "color": "Burning Red",
   "price": 517000000,
-  "img": "img/xdiavel-v4-red.jpg"
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/2J3yClbwEIxyTCewQVMARm/5c52e74f989df953ebccf293e2ba04c5/XDiavel-V4-BR-MY25-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o64",
@@ -1408,7 +1508,8 @@ const ORDER = [
   "trim": null,
   "color": "Black Edition",
   "price": 521000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3KudiuJkAPHEdwbhNCyK3t/b6aad2ed1d3366929911cf58c22fa5bd/2026-10-30_XDiavel-V4-Bk-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o65",
@@ -1419,7 +1520,8 @@ const ORDER = [
   "trim": null,
   "color": "GP26 Rosso Centenario",
   "price": 2884000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5V31JnREi1vXqnDIZumrXj/9f943d37bffa1c83ac16a596cc8acaec/2026-03-20_Superleggera-Centenario-MY26-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o66",
@@ -1551,7 +1653,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 234000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/uvUJPGp6zAIChX0hVBMDx/73bf9275569029594cbec9e7260b7add/2026-06-16_Desmo250-MX-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o78",
@@ -1606,7 +1709,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 252000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6rk9evW1n77NJmWFBAh2gm/af39da96d8bb3a67a17f758a98b4a312/2026-09-08_Desmo450-MX-MY27-Model-Blocks-630x390.png?fm=webp&q=85",
+  "cut": true
  },
  {
   "id": "o83",
@@ -1617,7 +1721,8 @@ const ORDER = [
   "trim": null,
   "color": "Racing Livery",
   "price": 289000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/1Pl1HCwyUwT3zkW9oCbuP1/f7b3fb3a46144bd27ab1aa2574322ad5/2026-09-08_Desmo450-MX-Factory-MY27-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o84",
@@ -2091,7 +2196,7 @@ ru: `<h1>Политика конфиденциальности</h1>
 <h3>5. Срок хранения</h3>
 <p>Данные хранятся столько, сколько необходимо для работы с обращением и выполнения требований законодательства, после чего удаляются или обезличиваются.</p>
 <h3>6. Ваши права</h3>
-<p>Вы можете запросить сведения о ваших данных, их уточнение, прекращение обработки или удаление в случаях, предусмотренных законом. Для этого свяжитесь с нами по телефону +998 77 343 04 03, в Telegram @ducatiuz_sales или в Instagram @ducatiuz.</p>
+<p>Вы можете запросить сведения о ваших данных, их уточнение, прекращение обработки или удаление в случаях, предусмотренных законом. Для этого свяжитесь с нами по телефону +998 78 120 04 04, в Telegram @ducatiuz_sales или в Instagram @ducatiuz.</p>
 <h3>7. Согласие</h3>
 <p>Отправляя заявку с отметкой о согласии, вы подтверждаете, что ознакомились с настоящей Политикой и даёте согласие на обработку указанных вами данных в целях, перечисленных в разделе 3. Согласие можно отозвать, обратившись к нам по контактам из раздела 6.</p>
 <h3>8. Cookie и технические данные</h3>
@@ -2114,7 +2219,7 @@ uz: `<h1>Maxfiylik siyosati</h1>
 <h3>5. Saqlash muddati</h3>
 <p>Ma’lumotlar murojaat bilan ishlash va qonun talablarini bajarish uchun zarur bo‘lgan muddat davomida saqlanadi, so‘ngra o‘chiriladi yoki anonimlashtiriladi.</p>
 <h3>6. Sizning huquqlaringiz</h3>
-<p>Qonunda nazarda tutilgan hollarda ma’lumotlaringiz haqida axborot olish, ularni aniqlashtirish, ishlov berishni to‘xtatish yoki o‘chirishni so‘rashingiz mumkin. Buning uchun +998 77 343 04 03 telefoni, Telegram @ducatiuz_sales yoki Instagram @ducatiuz orqali bog‘laning.</p>
+<p>Qonunda nazarda tutilgan hollarda ma’lumotlaringiz haqida axborot olish, ularni aniqlashtirish, ishlov berishni to‘xtatish yoki o‘chirishni so‘rashingiz mumkin. Buning uchun +998 78 120 04 04 telefoni, Telegram @ducatiuz_sales yoki Instagram @ducatiuz orqali bog‘laning.</p>
 <h3>7. Rozilik</h3>
 <p>Rozilik belgisi bilan ariza yuborib, siz ushbu Siyosat bilan tanishganingizni tasdiqlaysiz va ko‘rsatilgan ma’lumotlaringizga 3-bo‘limdagi maqsadlarda ishlov berishga rozilik bildirasiz. Rozilikni 6-bo‘limdagi kontaktlar orqali qaytarib olishingiz mumkin.</p>
 <h3>8. Cookie va texnik ma’lumotlar</h3>
@@ -2137,7 +2242,7 @@ en: `<h1>Privacy Policy</h1>
 <h3>5. Retention</h3>
 <p>Data is kept as long as needed to handle your request and meet legal requirements, then deleted or anonymised.</p>
 <h3>6. Your rights</h3>
-<p>Where the law allows, you may request information about your data, its correction, a stop to processing or its deletion. Contact us at +998 77 343 04 03, on Telegram @ducatiuz_sales or on Instagram @ducatiuz.</p>
+<p>Where the law allows, you may request information about your data, its correction, a stop to processing or its deletion. Contact us at +998 78 120 04 04, on Telegram @ducatiuz_sales or on Instagram @ducatiuz.</p>
 <h3>7. Consent</h3>
 <p>By sending a request with the consent box ticked, you confirm that you have read this Policy and agree to the processing of the data you provide for the purposes listed in section 3. You may withdraw consent using the contacts in section 6.</p>
 <h3>8. Cookies and technical data</h3>
@@ -2164,7 +2269,7 @@ ru: `<h1>Пользовательское соглашение</h1>
 <h3>7. Изменения</h3>
 <p>Соглашение может быть изменено без предварительного уведомления. Новая редакция вступает в силу с момента публикации на Сайте.</p>
 <h3>8. Контакты</h3>
-<p>Телефон: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
+<p>Телефон: +998 78 120 04 04 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
 uz: `<h1>Foydalanuvchi kelishuvi</h1>
 <p class="lg-date">2026-yil 30-noyabrdagi tahrir</p>
 <h3>1. Umumiy qoidalar</h3>
@@ -2183,7 +2288,7 @@ uz: `<h1>Foydalanuvchi kelishuvi</h1>
 <h3>7. O‘zgartirishlar</h3>
 <p>Kelishuv oldindan xabar berilmasdan o‘zgartirilishi mumkin. Yangi tahrir Saytda e’lon qilingan paytdan kuchga kiradi.</p>
 <h3>8. Kontaktlar</h3>
-<p>Telefon: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
+<p>Telefon: +998 78 120 04 04 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`,
 en: `<h1>User Agreement</h1>
 <p class="lg-date">Version of 30 November 2026</p>
 <h3>1. General</h3>
@@ -2202,7 +2307,7 @@ en: `<h1>User Agreement</h1>
 <h3>7. Changes</h3>
 <p>This Agreement may be changed without prior notice. A new version takes effect when published on the Site.</p>
 <h3>8. Contacts</h3>
-<p>Phone: +998 77 343 04 03 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`
+<p>Phone: +998 78 120 04 04 · Telegram: @ducatiuz_sales · Instagram: @ducatiuz</p>`
 }
 };
 
@@ -2211,7 +2316,7 @@ en: `<h1>User Agreement</h1>
 // ===== Ducati Uzbekistan showroom app (v2, 30.11.2026) =====
 const TG_USER = "ducatiuz_sales";
 const TG_URL = "https://t.me/" + TG_USER;
-const PHONE = "+998 77 343 04 03", PHONE_HREF = "tel:+998773430403";
+const PHONE = "+998 78 120 04 04", PHONE_HREF = "tel:+998781200404";
 // Адрес приёма заявок (например, Google Apps Script). Пусто → заявка уходит менеджеру через Telegram.
 const LEAD_ENDPOINT = "";
 
@@ -2291,6 +2396,7 @@ const T = {
 // Новые и обновлённые строки (30.11.2026)
 const T2 = {
  ru:{
+  demoL:"Демо",km:"км",askPrice:"Узнать цену",askDemo:"Демо-мотоцикл из нашего парка. Цену и условия менеджер назовёт в течение рабочего дня.",askNote:"Цену и условия назовёт менеджер.",naked:"Naked",
   kicker:"Официальный дилер Ducati · Tashkent City",h1a:"Ducati",h1b:"в Ташкенте",
   sub:"Мотоциклы в наличии со скидкой до {n}%, любая модель 2027 года под заказ и оригинальная экипировка.",
   heroCta:"Оставить заявку",heroSee:"Смотреть мотоциклы",
@@ -2323,6 +2429,7 @@ const T2 = {
   gearOffL:"скидка"
  },
  uz:{
+  demoL:"Demo",km:"km",askPrice:"Narxni bilish",askDemo:"Bizning parkimizdagi demo-mototsikl. Narx va shartlarni menejer ish kuni davomida aytadi.",askNote:"Narx va shartlarni menejer aytadi.",naked:"Naked",
   kicker:"Rasmiy Ducati dileri · Tashkent City",h1a:"Ducati",h1b:"Toshkentda",
   sub:"Mavjud mototsikllarga {n}% gacha chegirma, 2027 yilgi istalgan model buyurtmaga va original ekipirovka.",
   heroCta:"Ariza qoldirish",heroSee:"Mototsikllarni ko‘rish",
@@ -2352,6 +2459,7 @@ const T2 = {
   gearOffL:"chegirma"
  },
  en:{
+  demoL:"Demo",km:"km",askPrice:"Get the price",askDemo:"A demo bike from our fleet. Our manager will share the price and terms within one business day.",askNote:"Our manager will share the price and terms.",naked:"Naked",
   kicker:"Official Ducati dealer · Tashkent City",h1a:"Ducati",h1b:"in Tashkent",
   sub:"Motorcycles in stock at up to {n}% off, any 2027 model to order, and genuine Ducati apparel.",
   heroCta:"Send a request",heroSee:"View motorcycles",
@@ -2402,10 +2510,12 @@ const GEAR_OFF = () => { const c = {}; GEAR.forEach(g => { const v = goff(g); if
 function visual(b){
   const st = b.status === "transit" ? "transit" : "";
   const badge = off(b) ? `<span class="off">−${off(b)}%</span>` : "";
-  const media = b.img ? `<img src="${b.img}" alt="${esc(b.name)}" loading="lazy">`
+  const media = b.img && b.cut ? `<span class="bar"></span><span class="ghost">${b.family}</span><img src="${b.img}" alt="${esc(b.name)}" loading="lazy" onerror="this.remove()">`
+    : b.img ? `<img src="${b.img}" alt="${esc(b.name)}" loading="lazy">`
     : `<span class="bar"></span><span class="ghost">${b.family}</span><span class="ph">${t("photo")}</span>`;
-  return `<div class="vis ${b.img?"has-img":""}" style="--c:${b.hex}">${media}
-    <div class="badges"><span class="st ${st}"><i></i>${t(b.status)}</span>${badge}</div></div>`;
+  const stl = b.demo ? `<span class="st demo"><i></i>${t("demoL")} · ${fmt(b.demo.km)} ${t("km")}</span>` : `<span class="st ${st}"><i></i>${t(b.status)}</span>`;
+  return `<div class="vis ${b.img?"has-img":""} ${b.cut?"cut":""}" style="--c:${b.hex}">${media}
+    <div class="badges">${stl}${badge}</div></div>`;
 }
 const specOrder = ["power","torque","displacement","weight","tank","seat"];
 const specList = b => specOrder.filter(k => b.specs[k] != null);
@@ -2413,6 +2523,7 @@ function bikeLabel(b){
   const d = [];
   if (b.color) d.push(b.color[L]);
   if (b.year) d.push(b.year);
+  if (b.demo) d.push(t("demoL").toLowerCase() + " " + fmt(b.demo.km) + " " + t("km"));
   return b.name + (d.length ? " (" + d.join(", ") + ")" : "");
 }
 function metaLine(b, long){
@@ -2426,7 +2537,7 @@ function card(b, i){
   const ks = specList(b).slice(0,3);
   const price = b.price
     ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span><span class="sv">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span></div>`
-    : `<div><span class="req">${t("req")}</span></div>`;
+    : `<div><span class="req ask">${t("askPrice")}</span></div>`;
   return `<button class="card" style="--c:${b.hex};animation-delay:${Math.min(i,8)*60}ms" data-id="${b.id}">
     ${visual(b)}
     <div class="body">
@@ -2457,7 +2568,7 @@ function openSheet(id){
   const specs = specList(b).map(k => `<div><b>${num(b.specs[k])}<small>${t("u_"+k)}</small></b><span>${t(k)}</span></div>`).join("");
   const price = b.price
     ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span></div><span class="save">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span>`
-    : `<div><span class="now" style="font-size:22px">${t("req")}</span></div>`;
+    : `<div><span class="now" style="font-size:22px">${t("askPrice")}</span><span class="note" style="display:block;margin-top:8px">${t(b.demo ? "askDemo" : "askNote")}</span></div>`;
   const label = bikeLabel(b) + (b.price ? " — " + money(b.price) : "");
   $("#sheetBody").innerHTML = `${visual(b)}
     <div class="in">
@@ -2470,7 +2581,7 @@ function openSheet(id){
       <div class="pbox" style="flex-direction:column;align-items:flex-start;gap:12px">${price}</div>
       ${b.exhaustIncluded?`<div class="note">${t("exhaust")}</div>`:""}
       <div class="ctas">
-        <button class="btn red" data-lead="buy" data-item="${esc(label)}">${ICON_AR}${t("leaveReq")}</button>
+        <button class="btn red" data-lead="buy" data-item="${esc(label)}">${ICON_AR}${b.price ? t("leaveReq") : t("askPrice")}</button>
         <div class="row">
           <button class="btn ghostb" data-lead="test" data-item="${esc(bikeLabel(b))}">${t("test")}</button>
           <a class="btn ghostb" href="${tgLink(t("msgBike").replace("{b}", bikeLabel(b)) + (b.price ? " " + t("priceL") + ": " + money(b.price) + "." : ""))}" target="_blank" rel="noopener">${ICON_TG}Telegram</a>
@@ -2484,14 +2595,14 @@ function openSheet(id){
 /* ---------- to order ---------- */
 function orderLabel(o){ return o.name + (o.trim ? " " + o.trim : "") + (o.color ? " (" + o.color + ")" : ""); }
 function orderCard(o, i){
-  const media = o.img ? `<img src="${o.img}" alt="${esc(o.name)}" loading="lazy">`
+  const media = o.img ? `<span class="bar"></span><span class="ghost">${o.ghost}</span><img src="${o.img}" alt="${esc(o.name)}" loading="lazy" onerror="this.remove()">`
     : `<span class="bar"></span><span class="ghost">${o.ghost}</span>`;
   const shown = REV.has(o.id);
   const right = shown
     ? `<div class="shown">${moneyH(o.price)}<small>${t("vatIncl")}</small></div><button class="obuy" data-lead="order" data-item="${esc(orderLabel(o) + " — " + money(o.price))}">${ICON_AR}${t("order")}</button>`
     : `<button class="reveal" data-o="${o.id}">${t("showPrice")}</button>`;
   return `<div class="card ocard" style="--c:${o.hex};animation-delay:${Math.min(i,12)*40}ms">
-    <div class="vis ${o.img?"has-img":""}" style="--c:${o.hex}">${media}</div>
+    <div class="vis ${o.img?"cut":""}" style="--c:${o.hex}">${media}</div>
     <div class="body">
       <div class="meta">${o.color?esc(o.color):t("ofam")[o.fam]} · 2027</div>
       <h3>${esc(o.name)}</h3>

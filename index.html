@@ -14,7 +14,9 @@
 <meta property="og:image" content="https://ducatiuz.github.io/showroom/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23CC0000'/%3E%3Crect x='11' y='11' width='10' height='10' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="img/logo/favicon-64.png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
 
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -248,6 +250,20 @@ footer .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
 body.lock{overflow:hidden}
 
 /* ================= v2 additions ================= */
+.brand{align-items:center;gap:10px}
+.brand .shield{height:30px;width:auto;display:block}
+.brand b{padding-left:2px}
+.brand i{padding-left:10px;border-left:1px solid #444}
+@media(max-width:479px){.brand .shield{height:26px}.brand{gap:8px}.brand i{padding-left:8px}}
+.hshield{display:block;height:64px;width:auto;margin-bottom:22px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.5))}
+@media(min-width:900px){.hshield{height:84px}}
+.fshield{display:block;height:58px;width:auto;margin-bottom:18px;opacity:.95}
+.lshield{display:block;height:44px;width:auto;margin-bottom:16px}
+.why{position:relative}
+.why .wmark{position:absolute;right:-2%;top:30px;height:340px;width:auto;opacity:.035;pointer-events:none}
+@media(max-width:699px){.why .wmark{height:200px;right:-8%}}
+.vis .shph{position:absolute;left:50%;top:44%;height:38%;width:auto;transform:translate(-50%,-50%);opacity:.14}
+.gimg .noph img{height:44%;width:auto;opacity:.25;padding:0}
 .vis.cut img{object-fit:contain;padding:7% 6% 5%;filter:drop-shadow(0 18px 18px rgba(0,0,0,.55))}
 .vis.cut .ghost{opacity:.7}
 .sheet .vis.cut{aspect-ratio:16/10}
@@ -273,12 +289,12 @@ body{padding-bottom:env(safe-area-inset-bottom)}
 /* hero: full screen photo */
 .hero2{position:relative;min-height:calc(100svh - 60px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line);background:#0b0b0b}
 .hero2 picture,.hero2 .ph{position:absolute;inset:0}
-.hero2 img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.04);animation:kb 14s ease-out forwards}
+.hero2 picture img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.04);animation:kb 14s ease-out forwards}
 @keyframes kb{to{transform:scale(1)}}
 .hero2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.35) 0%,rgba(11,11,11,0) 30%,rgba(11,11,11,.55) 58%,#0b0b0b 92%)}
 @media(min-width:900px){
   .hero2 picture{left:38%}
-  .hero2 img{object-position:50% 50%}
+  .hero2 picture img{object-position:50% 50%}
   .hero2::after{background:linear-gradient(90deg,#0b0b0b 36%,rgba(11,11,11,.6) 52%,rgba(11,11,11,0) 72%),linear-gradient(0deg,#0b0b0b 0%,rgba(11,11,11,0) 30%)}
   .hero2{align-items:center}
 }
@@ -401,7 +417,7 @@ footer .fine{display:grid;gap:10px}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><b>DUCATI</b><span class="dot"></span><i>UZBEKISTAN</i></a>
+    <a class="brand" href="#top"><img class="shield" src="img/logo/shield-red-sm.png" alt="Ducati"><b>DUCATI</b><i>UZBEKISTAN</i></a>
     <nav class="nav">
       <a href="#stock" data-t="navStock" data-v="stock"></a>
       <a href="#order" data-t="navOrder" data-v="order"></a>
@@ -423,6 +439,7 @@ footer .fine{display:grid;gap:10px}
     <img src="img/wide/xdiavel-black-tall.jpg" alt="Ducati XDiavel V4">
   </picture>
   <div class="wrap">
+    <img class="hshield" src="img/logo/shield-red-sm.png" alt="Ducati">
     <div class="kicker" data-t="kicker"></div>
     <h1><span data-t="h1a"></span><em data-t="h1b"></em></h1>
     <p class="sub" id="sub"></p>
@@ -497,6 +514,7 @@ footer .fine{display:grid;gap:10px}
   </section>
 
   <section class="why">
+    <img class="wmark" src="img/logo/shield-white-sm.png" alt="" aria-hidden="true">
     <div class="kicker" data-t="wk"></div>
     <h2 data-t="wt"></h2>
     <div class="wgrid" id="wgrid"></div>
@@ -522,6 +540,7 @@ footer .fine{display:grid;gap:10px}
   <div class="wrap">
     <div>
       <h4 data-t="fShow"></h4>
+      <img class="fshield" src="img/logo/shield-white-sm.png" alt="Ducati">
       <div class="big">Ducati<br>Uzbekistan</div>
       <p style="margin-top:12px" data-t="addr"></p>
       <p data-t="hours"></p>
@@ -568,6 +587,7 @@ footer .fine{display:grid;gap:10px}
   <div class="pn" role="dialog" aria-modal="true">
     <button class="x" data-lclose aria-label="close"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14" stroke="#fff" stroke-width="1.6"/></svg></button>
     <form id="lform" novalidate>
+      <img class="lshield" src="img/logo/shield-red-sm.png" alt="Ducati">
       <div class="kicker">Ducati Uzbekistan</div>
       <h2 style="margin-top:14px" data-t="fTitle"></h2>
       <p class="fs" data-t="fSub"></p>
@@ -590,7 +610,7 @@ footer .fine{display:grid;gap:10px}
 </div>
 
 <div class="legal" id="legal" aria-hidden="true">
-  <div class="lbar"><div class="wrap"><a href="#" id="lback">← <span data-t="back"></span></a><span class="brand"><b style="font-size:15px">DUCATI</b><span class="dot"></span></span></div></div>
+  <div class="lbar"><div class="wrap"><a href="#" id="lback">← <span data-t="back"></span></a><span class="brand"><img class="shield" src="img/logo/shield-red-sm.png" alt="Ducati"><b style="font-size:15px">DUCATI</b></span></div></div>
   <div class="wrap"><article id="legalBody"></article></div>
 </div>
 
@@ -1150,7 +1170,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 243000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/6XEWzL4Pk7XkC8VerxGoS4/e3f1102aa8275a13e1d71f80f5607070/2025-10-20_Monster-Red-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o34",
@@ -1161,7 +1182,8 @@ const ORDER = [
   "trim": null,
   "color": "Iceberg White",
   "price": 246000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/5aU9NwzQdsQlMVDPbAUn9w/feed6351f8f2077556f92d253b3cf0b4/2025-10-20_Monster-White-MY26-360_0017_it-14.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o35",
@@ -1172,7 +1194,8 @@ const ORDER = [
   "trim": null,
   "color": "Sport Livery",
   "price": 249000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3srE1xkGwRFh705hyqRiJL/c6315ec1dbf73aac71b7b0682606b112/2026-03-11_Monster-Sport-Livery-MY26-360_0000_it.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o36",
@@ -1195,7 +1218,8 @@ const ORDER = [
   "trim": null,
   "color": "Iceberg White",
   "price": 252000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3mn7oOBWjUWridG13Gh94X/718b83615d1d1e7280df14be2c4d84d4/2025-10-20_Monster-Plus-White-MY26-360_0017_it-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o38",
@@ -1206,7 +1230,8 @@ const ORDER = [
   "trim": null,
   "color": "Sport Livery",
   "price": 256000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/3JDRwn2hEasHIyw7thpszc/79d2781dfee063a13680e8bc9018d032/2026-03-11_Monster-Plus-Sport-Livery-MY26-360_0000_it.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o39",
@@ -1698,7 +1723,8 @@ const ORDER = [
   "trim": null,
   "color": "Ducati Red",
   "price": 269000000,
-  "img": ""
+  "img": "https://images.ctfassets.net/x7j9qwvpvr5s/44vToTKsW5DmvTuJ7B2LKC/02344513d6016f5c87314ca46fd3974c/2026-09-08_Desmo450-SM-MY27-360_0017_en-16.png?w=900&fm=webp&q=82",
+  "cut": true
  },
  {
   "id": "o82",
@@ -2512,7 +2538,7 @@ function visual(b){
   const badge = off(b) ? `<span class="off">−${off(b)}%</span>` : "";
   const media = b.img && b.cut ? `<span class="bar"></span><span class="ghost">${b.family}</span><img src="${b.img}" alt="${esc(b.name)}" loading="lazy" onerror="this.remove()">`
     : b.img ? `<img src="${b.img}" alt="${esc(b.name)}" loading="lazy">`
-    : `<span class="bar"></span><span class="ghost">${b.family}</span><span class="ph">${t("photo")}</span>`;
+    : `<span class="bar"></span><span class="ghost">${b.family}</span><img class="shph" src="img/logo/shield-white-sm.png" alt=""><span class="ph">${t("photo")}</span>`;
   const stl = b.demo ? `<span class="st demo"><i></i>${t("demoL")} · ${fmt(b.demo.km)} ${t("km")}</span>` : `<span class="st ${st}"><i></i>${t(b.status)}</span>`;
   return `<div class="vis ${b.img?"has-img":""} ${b.cut?"cut":""}" style="--c:${b.hex}">${media}
     <div class="badges">${stl}${badge}</div></div>`;
@@ -2596,7 +2622,7 @@ function openSheet(id){
 function orderLabel(o){ return o.name + (o.trim ? " " + o.trim : "") + (o.color ? " (" + o.color + ")" : ""); }
 function orderCard(o, i){
   const media = o.img ? `<span class="bar"></span><span class="ghost">${o.ghost}</span><img src="${o.img}" alt="${esc(o.name)}" loading="lazy" onerror="this.remove()">`
-    : `<span class="bar"></span><span class="ghost">${o.ghost}</span>`;
+    : `<span class="bar"></span><span class="ghost">${o.ghost}</span><img class="shph" src="img/logo/shield-white-sm.png" alt="">`;
   const shown = REV.has(o.id);
   const right = shown
     ? `<div class="shown">${moneyH(o.price)}<small>${t("vatIncl")}</small></div><button class="obuy" data-lead="order" data-item="${esc(orderLabel(o) + " — " + money(o.price))}">${ICON_AR}${t("order")}</button>`
@@ -2627,7 +2653,7 @@ function renderOrder(){
 const SIZE_ORDER = ["XS","S","M","L","XL","XXL"];
 const sizeKey = s => /^\d+$/.test(s) ? [0, +s] : [1, SIZE_ORDER.indexOf(s)];
 function gearCard(g, i){
-  const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}" loading="lazy">` : `<div class="noph">DUCATI</div>`;
+  const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}" loading="lazy">` : `<div class="noph"><img src="img/logo/shield-white-sm.png" alt=""></div>`;
   const price = g.sale
     ? `<span class="was">${fmt(g.price)}</span><span class="now">${fmt(g.sale)}<small>${t("cur")}</small></span>`
     : `<span class="req">${t("req")}</span>`;
@@ -2656,7 +2682,7 @@ let GPICK = null;
 function openGear(id, pick){
   const g = GEAR.find(x => x.id === id); if (!g) return;
   GPICK = pick || (GSIZE !== "all" && (g.sizes||[]).includes(GSIZE) ? GSIZE : null);
-  const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}">` : `<div class="noph">DUCATI</div>`;
+  const img = g.img ? `<img src="${g.img}" alt="${esc(g.name)}">` : `<div class="noph"><img src="img/logo/shield-white-sm.png" alt=""></div>`;
   const price = g.sale
     ? `<div><span class="was">${money(g.price)}</span><span class="now">${moneyH(g.sale)}</span></div><span class="save">${t("save").replace("{v}", money(g.price - g.sale))}</span>`
     : `<div><span class="now" style="font-size:22px">${t("req")}</span></div>`;

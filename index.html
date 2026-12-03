@@ -764,7 +764,7 @@ const STOCK = [
     id: "multistrada-v4s-demo", family: "MULTISTRADA", name: "Multistrada V4 S", year: null,
     segment: "adventure", status: "showroom", demo: { km: 4118 },
     color: null, hex: "#CC0000",
-    price: null, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/24z719U8U2MXuHs6MyzRH5/2e4be4fa3bda51f7b76ae0e951352ec9/Multistrada-V4-S-Red-MY25-360_0017_it-15.png?w=900&fm=webp&q=82", cut: true,
+    price: 408500000, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/24z719U8U2MXuHs6MyzRH5/2e4be4fa3bda51f7b76ae0e951352ec9/Multistrada-V4-S-Red-MY25-360_0017_it-15.png?w=900&fm=webp&q=82", cut: true,
     specs: { power: 170, torque: 124, displacement: 1158, tank: 22, seat: "840–860" },
     tagline: {
       ru: "Эталонный турэндуро Ducati: мотор V4 Granturismo на 170 л.с. и полуактивная подвеска Skyhook. Демо-мотоцикл из нашего парка, готов к дальним дорогам.",
@@ -780,8 +780,8 @@ const STOCK = [
   {
     id: "streetfighter-v4s-demo", family: "STREETFIGHTER", name: "Streetfighter V4 S", year: 2024,
     segment: "naked", status: "showroom", demo: { km: 1058 },
-    color: null, hex: "#CC0000",
-    price: null, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/5yWBCU5HcpYVmAJZizS8Ai/5a99d2408397d7e0e4a7fa2cf02f812c/Streetfighter-V4-S-MY25-Model-Blocks-630x390.png?fm=webp&q=85", cut: true,
+    color: { ru: "Grey Nero", uz: "Grey Nero", en: "Grey Nero" }, hex: "#3A3D40",
+    price: 354500000, oldPrice: null, img: "https://images.ctfassets.net/x7j9qwvpvr5s/4xL2pen7uEx0i0RFxZeTXj/b6aea294312b15518dfa0c09d28b6d29/SFV4S_DARKSTEALTH_LIQUIDGREY_00.png?w=900&fm=webp&q=82", cut: true,
     specs: { power: 208, torque: 123, displacement: 1103, tank: 16, seat: 845 },
     tagline: {
       ru: "Самый дерзкий нейкед Ducati: 208 л.с. от Desmosedici Stradale, крылья-бипланы и электронная подвеска Öhlins. Пробег всего 1 058 км.",
@@ -798,7 +798,7 @@ const STOCK = [
     id: "xdiavel-v4-black-demo", family: "XDIAVEL", name: "XDiavel V4", year: null,
     segment: "cruiser", status: "showroom", demo: { km: 263 },
     color: { ru: "Black Lava", uz: "Black Lava", en: "Black Lava" }, hex: "#2B2B2B",
-    price: null, oldPrice: null, img: "img/xdiavel-v4-black.jpg",
+    price: 420500000, oldPrice: null, img: "img/xdiavel-v4-black.jpg",
     specs: { power: 168, torque: 126, displacement: 1158, weight: 229, tank: 20, seat: 770 },
     tagline: {
       ru: "Спорт-круизер с сердцем MotoGP в цвете Black Lava, практически новый: пробег всего 263 км. 168 л.с. и разгон до 100 км/ч меньше чем за 3 секунды.",
@@ -2562,7 +2562,7 @@ function metaLine(b, long){
 function card(b, i){
   const ks = specList(b).slice(0,3);
   const price = b.price
-    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span><span class="sv">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span></div>`
+    ? (b.oldPrice ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span><span class="sv">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span></div>` : `<div><span class="now">${moneyH(b.price)}</span></div>`)
     : `<div><span class="req ask">${t("askPrice")}</span></div>`;
   return `<button class="card" style="--c:${b.hex};animation-delay:${Math.min(i,8)*60}ms" data-id="${b.id}">
     ${visual(b)}
@@ -2593,7 +2593,7 @@ function openSheet(id){
   const b = STOCK.find(x => x.id === id); if (!b) return;
   const specs = specList(b).map(k => `<div><b>${num(b.specs[k])}<small>${t("u_"+k)}</small></b><span>${t(k)}</span></div>`).join("");
   const price = b.price
-    ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span></div><span class="save">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span>`
+    ? (b.oldPrice ? `<div><span class="was">${money(b.oldPrice)}</span><span class="now">${moneyH(b.price)}</span></div><span class="save">${t("save").replace("{v}", money(b.oldPrice-b.price))}</span>` : `<div><span class="now">${moneyH(b.price)}</span></div>`)
     : `<div><span class="now" style="font-size:22px">${t("askPrice")}</span><span class="note" style="display:block;margin-top:8px">${t(b.demo ? "askDemo" : "askNote")}</span></div>`;
   const label = bikeLabel(b) + (b.price ? " — " + money(b.price) : "");
   $("#sheetBody").innerHTML = `${visual(b)}
